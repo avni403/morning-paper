@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>{{ paper_name }} - {{ date_long }}</title>
+<style>{% include "style.css" %}</style></head>
+<body>
+{% macro story(s, lead=False) %}
+  {% if s.developing %}<div class="tag">Developing story</div>{% endif %}
+  {% if lead %}<h2>{{ s.headline }}</h2>{% else %}<h3>{{ s.headline }}</h3>{% endif %}
+  {% if s.previously %}<p class="prev">Previously: {{ s.previously }}</p>{% endif %}
+  {% if lead %}<div class="body">{% for p in s.body|paras %}<p>{{ p }}</p>{% endfor %}</div>
+  {% else %}{% for p in s.body|paras %}<p>{{ p }}</p>{% endfor %}{% endif %}
+  <div class="links"><span class="src">{{ s.source }}</span> &middot; <a href="{{ s.url }}">Read more: {{ s.url|domain }}</a>
+    {% for r in s.related %} &middot; <a href="{{ r.url }}">{{ r.source }}</a>{% endfor %}</div>
+{% endmacro %}
+
+{% if demo %}<div class="sample-banner">SAMPLE EDITION - placeholder text to preview the layout. Not real news.</div>{% endif %}
+<div class="masthead">
+  <h1>{{ paper_name }}</h1>
+  <div class="meta"><span>{{ date_long }}</span><span>Edition no. {{ edition }}</span><span>{{ n_stories }} stories &middot; about {{ minutes }} min read</span></div>
+</div>
+
+<div class="lead">{{ story(lead, True) }}</div>
+
+{% for sec in sections %}
+  <div class="section-title">{{ sec.title }}</div>
+  <div class="cols">{% for s in sec.stories %}<div class="story">{{ story(s) }}</div>{% endfor %}</div>
+{% endfor %}
+
+{% for r in reports %}
+<div class="report">
+  <div class="label">Report brief &middot; {{ r.source }}</div>
+  <h3>{{ r.headline }}</h3>
+  <p>{{ r.what_it_is }}</p>
+  <ol>{% for t in r.takeaways %}<li>{{ t }}</li>{% endfor %}</ol>
+  <p class="sowhat">For an investor: {{ r.so_what }}</p>
+  <div class="links">Go deeper: <a href="{{ r.url }}">Original / main coverage ({{ r.url|domain }})</a>
+    {% for x in r.related %} &middot; <a href="{{ x.url }}">{{ x.source }}</a>{% endfor %}</div>
+</div>
+{% endfor %}
+
+{% if following %}
+<div class="following"><h4>Stories we are following</h4>
+  {% for f in following %}<div><b>{{ f.name }}.</b> {{ f.summary }}</div>{% endfor %}
+</div>
+{% endif %}
+<div class="footer-note">Compiled automatically from public news feeds and summarised by AI. Check the linked sources for anything important.
+  {% if failed_feeds %}<br>Sources unavailable today: {{ failed_feeds|join(', ') }}{% endif %}</div>
+</body></html>
