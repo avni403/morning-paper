@@ -1,0 +1,56 @@
+name: Morning Edition
+
+on:
+  schedule:
+    - cron: "30 0 * * *"   # every day 6:00 AM IST (00:30 UTC)
+    - cron: "0 1 * * 0"    # Sundays 6:30 AM IST: weekly Ideas edition
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "What to build"
+        type: choice
+        default: demo
+        options: [demo, daily, weekly]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      MODE: ${{ github.event.inputs.mode || (github.event.schedule == '0 1 * * 0' && 'weekly') || 'daily' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install system libraries and fonts
+        run: sudo apt-get update && sudo apt-get install -y libpango-1.0-0 libpangoft2-1.0-0 fonts-liberation
+
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+
+      - name: Build the paper
+        run: python paper.py "$MODE"
+
+      - name: Save the PDF
+        uses: actions/upload-artifact@v4
+        with:
+          name: newspaper-${{ env.MODE }}
+          path: output/*.pdf
+          retention-days: 30
+
+      - name: Remember today's stories
+        if: env.MODE != 'demo'
+        run: |
+          git config user.name "morning-edition-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add memory
+          git diff --cached --quiet || (git commit -m "Update story memory" && git push)
