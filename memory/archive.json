@@ -1,1 +1,98 @@
-[]
+[
+  {
+    "date": "2026-11-30",
+    "section": "ai",
+    "headline": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
+    "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "world",
+    "headline": "Pakistan deploys troops to Saudi Arabia amid Houthi attacks",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "world",
+    "headline": "Houthis propose ceasefire and port access in peace plan sent to Oman",
+    "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "world",
+    "headline": "Iran's 'double-tap' ship attacks aim to deter Strait of Hormuz transit",
+    "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "india",
+    "headline": "India's Parliament to vote on expanding lower house, reserving seats for women",
+    "url": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "ai",
+    "headline": "Nvidia CEO Jensen Huang to testify before Congress this week",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "ai",
+    "headline": "Studies suggest AI use may be impacting human cognitive skills",
+    "url": "https://www.aljazeera.com/economy/2026/11/30/will-ai-make-us-stupid-some-studies-already-point-to-declining-cognition?traffic_source=rss"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "business",
+    "headline": "Ripik.ai secures $14 million for AI in manufacturing",
+    "url": "https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors/"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "business",
+    "headline": "India's Astrobase raises $75 million for reusable rocket development",
+    "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "markets",
+    "headline": "AI stocks plunge, with CoreWeave down 69.2%",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/ai-stocks-crash-coreweave-softbank-and-sk-hynix-plunge-up-to-69-from-peaks/slideshow/136284984.cms"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "markets",
+    "headline": "Seven IPOs to raise over Rs 5,100 crore this week",
+    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-swara-baby-products-among-7-ipos-to-raise-rs-5122-crore-this-week-check-details/slideshow/136287718.cms"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "science",
+    "headline": "Scientists debate establishing a distinct lunar time zone",
+    "url": "https://www.nature.com/articles/d41586-026-03889-0"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "science",
+    "headline": "LSD and psilocybin show distinct brain activity patterns",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "sports",
+    "headline": "FIDE World Championship 2026: Game 6 details released",
+    "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "sports",
+    "headline": "Sindarov takes lead in FIDE World Championship after Gukesh's blunder",
+    "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-5"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "sports",
+    "headline": "Italy wins fourth consecutive Davis Cup title",
+    "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss"
+  }
+]

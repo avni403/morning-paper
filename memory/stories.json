@@ -1,1 +1,65 @@
-{"edition": 0, "stories": {}}
+{
+  "edition": 1,
+  "stories": {
+    "s_lawmakers-to-question-nvidia-ceo-on-info": {
+      "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
+      "summary": "Nvidia CEO Jensen Huang faces congressional questioning regarding alleged information sharing with a suspected Chinese spy.",
+      "last_update": "2026-11-30",
+      "first_seen": "2026-11-30"
+    },
+    "s_pakistan-deploys-troops-to-saudi-arabia-": {
+      "name": "Pakistan deploys troops to Saudi Arabia amid Houthi attacks",
+      "summary": "Pakistan is sending troops to Saudi Arabia to aid in defense against Houthi attacks.",
+      "last_update": "2026-11-30",
+      "first_seen": "2026-11-30"
+    },
+    "s_houthis-propose-ceasefire-and-port-acces": {
+      "name": "Houthis propose ceasefire and port access in peace plan sent to Oman",
+      "summary": "Houthis have sent a peace proposal to Oman including a ceasefire and port access, while fighting continues in Yemen.",
+      "last_update": "2026-11-30",
+      "first_seen": "2026-11-30"
+    },
+    "s_iran-s-double-tap-ship-attacks-aim-to-de": {
+      "name": "Iran's 'double-tap' ship attacks aim to deter Strait of Hormuz transit",
+      "summary": "Iran's repeated 'double-tap' attacks on ships in the Strait of Hormuz are seen as a strategy to deter transit and assert control.",
+      "last_update": "2026-11-30",
+      "first_seen": "2026-11-30"
+    },
+    "s_india-s-parliament-to-vote-on-expanding-": {
+      "name": "India's Parliament to vote on expanding lower house, reserving seats for women",
+      "summary": "India's Parliament will vote on expanding the lower house and reserving seats for women.",
+      "last_update": "2026-11-30",
+      "first_seen": "2026-11-30"
+    },
+    "s_nvidia-ceo-jensen-huang-to-testify-befor": {
+      "name": "Nvidia CEO Jensen Huang to testify before Congress this week",
+      "summary": "Nvidia CEO Jensen Huang is set to testify before Congress this week regarding a suspected spy and chip sales.",
+      "last_update": "2026-11-30",
+      "first_seen": "2026-11-30"
+    },
+    "s_india-s-astrobase-raises-75-million-for-": {
+      "name": "India's Astrobase raises $75 million for reusable rocket development",
+      "summary": "Indian space startup Astrobase raised $75 million to develop reusable rockets with advanced engine technology.",
+      "last_update": "2026-11-30",
+      "first_seen": "2026-11-30"
+    },
+    "s_ai-stocks-plunge-with-coreweave-down-69-": {
+      "name": "AI stocks plunge, with CoreWeave down 69.2%",
+      "summary": "Major AI stocks, including CoreWeave, SoftBank, and Nvidia, have fallen significantly from their peaks, with the selloff expected to continue.",
+      "last_update": "2026-11-30",
+      "first_seen": "2026-11-30"
+    },
+    "s_fide-world-championship-2026-game-6-deta": {
+      "name": "FIDE World Championship 2026: Game 6 details released",
+      "summary": "Game six of the FIDE World Championship is set for Monday, with Gukesh Dommaraju playing white after losing the previous game.",
+      "last_update": "2026-11-30",
+      "first_seen": "2026-11-30"
+    },
+    "s_sindarov-takes-lead-in-fide-world-champi": {
+      "name": "Sindarov takes lead in FIDE World Championship after Gukesh's blunder",
+      "summary": "Javokhir Sindarov leads Gukesh Dommaraju 3-2 in the FIDE World Championship after winning game five due to an endgame blunder.",
+      "last_update": "2026-11-30",
+      "first_seen": "2026-11-30"
+    }
+  }
+}
