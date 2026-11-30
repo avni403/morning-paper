@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>{{ paper_name }} Ideas - {{ date_long }}</title>
+<style>{% include "style.css" %}</style></head>
+<body>
+<div class="masthead">
+  <h1>{{ paper_name }}: Ideas</h1>
+  <div class="meta"><span>{{ date_long }}</span><span>The weekly deep-read</span><span>about {{ minutes }} min read</span></div>
+</div>
+
+{% if explainers %}<div class="section-title">Understand the week</div>
+{% for e in explainers %}<div class="story" style="break-inside:auto"><h3 style="font-size:14pt">{{ e.title }}</h3>
+  <div class="cols">{% for p in e.body|paras %}<p>{{ p }}</p>{% endfor %}</div></div>{% endfor %}{% endif %}
+
+{% if concepts %}<div class="section-title">Ideas worth knowing</div>
+<div class="cols">{% for c in concepts %}<div class="story"><h3>{{ c.term }}</h3>{% for p in c.body|paras %}<p>{{ p }}</p>{% endfor %}</div>{% endfor %}</div>{% endif %}
+
+{% if debates %}<div class="section-title">The debates</div>
+{% for d in debates %}<div class="debate"><h3>{{ d.question }}</h3>
+  <p>{{ d.context }}</p>
+  <div class="positions">{% for p in d.positions %}<div class="position"><h5>{{ p.label }}</h5><p>{{ p.argument }}</p>
+    <div class="links">{{ p.source }}{% if p.url %}: <a href="{{ p.url }}">{{ p.piece }}</a>{% endif %}</div></div>{% endfor %}</div>
+  <div class="agree"><b>Common ground:</b> {{ d.common_ground }}<br><b>What would change minds:</b> {{ d.what_would_change_minds }}</div>
+</div>{% endfor %}{% endif %}
+
+{% if reads %}<div class="section-title">Further reading</div>
+{% for r in reads %}<div class="read"><b><a href="{{ r.url }}">{{ r.title }}</a></b> <span class="links">{{ r.source }}</span><br>{{ r.note }}</div>{% endfor %}{% endif %}
+
+<div class="footer-note">Compiled automatically from public sources and summarised by AI; each position is the editor's fair reading of the linked piece. Read the originals before forming a view.
+  {% if failed_feeds %}<br>Sources unavailable: {{ failed_feeds|join(', ') }}{% endif %}</div>
+</body></html>
