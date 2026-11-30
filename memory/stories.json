@@ -1,9 +1,9 @@
 {
-  "edition": 1,
+  "edition": 2,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
-      "summary": "Nvidia CEO Jensen Huang faces congressional questioning regarding alleged information sharing with a suspected Chinese spy.",
+      "summary": "US lawmakers will question Nvidia CEO Jensen Huang about information shared with Alice Huang, a suspected Chinese spy, and potential chip smuggling to China.",
       "last_update": "2026-11-30",
       "first_seen": "2026-11-30"
     },
@@ -27,19 +27,19 @@
     },
     "s_india-s-parliament-to-vote-on-expanding-": {
       "name": "India's Parliament to vote on expanding lower house, reserving seats for women",
-      "summary": "India's Parliament will vote on expanding the lower house and reserving seats for women.",
+      "summary": "India's Parliament is scheduled to vote on a bill to expand the lower house and reserve seats for women.",
       "last_update": "2026-11-30",
       "first_seen": "2026-11-30"
     },
     "s_nvidia-ceo-jensen-huang-to-testify-befor": {
       "name": "Nvidia CEO Jensen Huang to testify before Congress this week",
-      "summary": "Nvidia CEO Jensen Huang is set to testify before Congress this week regarding a suspected spy and chip sales.",
+      "summary": "Nvidia CEO Jensen Huang will testify before Congress this week regarding his ties to a suspected Chinese spy and chip sales, despite his recent reinstatement.",
       "last_update": "2026-11-30",
       "first_seen": "2026-11-30"
     },
     "s_india-s-astrobase-raises-75-million-for-": {
       "name": "India's Astrobase raises $75 million for reusable rocket development",
-      "summary": "Indian space startup Astrobase raised $75 million to develop reusable rockets with advanced engine technology.",
+      "summary": "Indian space startup Astrobase has raised $75 million to develop reusable rockets with advanced engine technology, targeting its first launch in 2029.",
       "last_update": "2026-11-30",
       "first_seen": "2026-11-30"
     },
@@ -51,13 +51,31 @@
     },
     "s_fide-world-championship-2026-game-6-deta": {
       "name": "FIDE World Championship 2026: Game 6 details released",
-      "summary": "Game six of the FIDE World Championship is set for Monday, with Gukesh Dommaraju playing white after losing the previous game.",
+      "summary": "Game six of the FIDE World Championship is today, with Gukesh Dommaraju playing white against Javokhir Sindarov.",
       "last_update": "2026-11-30",
       "first_seen": "2026-11-30"
     },
     "s_sindarov-takes-lead-in-fide-world-champi": {
       "name": "Sindarov takes lead in FIDE World Championship after Gukesh's blunder",
-      "summary": "Javokhir Sindarov leads Gukesh Dommaraju 3-2 in the FIDE World Championship after winning game five due to an endgame blunder.",
+      "summary": "Javokhir Sindarov leads Gukesh Dommaraju 3-2 in the World Chess Championship after winning game five; nine games remain.",
+      "last_update": "2026-11-30",
+      "first_seen": "2026-11-30"
+    },
+    "s_kim-jong-un-to-visit-china": {
+      "name": "Kim Jong Un to visit China",
+      "summary": "North Korean leader Kim Jong Un has accepted Xi Jinping's invitation for an upcoming state visit to China.",
+      "last_update": "2026-11-30",
+      "first_seen": "2026-11-30"
+    },
+    "s_israel-clears-stabilisation-force-to-ent": {
+      "name": "Israel clears 'stabilisation' force to enter Gaza",
+      "summary": "Israel has approved a pilot deployment of the International Stabilization Force (ISF) in Gaza, with a mandate to disarm Hamas.",
+      "last_update": "2026-11-30",
+      "first_seen": "2026-11-30"
+    },
+    "s_rupee-logs-best-month-in-eight-years-on-": {
+      "name": "Rupee logs best month in eight years on foreign inflows",
+      "summary": "The Indian rupee achieved its best monthly gain in eight years in November, driven by foreign investment and lower oil prices.",
       "last_update": "2026-11-30",
       "first_seen": "2026-11-30"
     }
