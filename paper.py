@@ -334,6 +334,7 @@ def update_memory(ctx, mem, today):
     cutoff = (today - dt.timedelta(days=21)).date().isoformat()
     mem["stories"] = {k: v for k, v in mem["stories"].items() if v["last_update"] >= cutoff}
     mem["edition"] = ctx["edition"]
+    mem["last_built"] = iso
     save_json(MEMORY, mem)
     arch = load_json(ARCHIVE, [])
     arch += [{"date": iso, "section": s["section"], "headline": s["headline"], "url": s["url"]} for s in all_stories]
@@ -486,11 +487,21 @@ def main():
     if mode == "demo":
         render("daily.html", demo_daily(today), OUT / f"demo-{stamp}.pdf")
         return
+    scheduled = os.environ.get("GITHUB_EVENT_NAME") == "schedule"
     if mode == "weekly":
+        if scheduled and load_json(MEMORY, {}).get("last_weekly") == stamp:
+            print("Weekly edition was already built today. Skipping this backup run.")
+            return
         ctx = run_weekly(today)
         render("weekly.html", ctx, OUT / f"ideas-{stamp}.pdf")
+        mem = load_json(MEMORY, {"edition": 0, "stories": {}})
+        mem["last_weekly"] = stamp
+        save_json(MEMORY, mem)
         return
     mem = load_json(MEMORY, {"edition": 0, "stories": {}})
+    if scheduled and mem.get("last_built") == stamp:
+        print("Today's paper was already built. Skipping this backup run.")
+        return
     cands, failed = fetch_candidates(config.DAILY_FEEDS, config.LOOKBACK_HOURS)
     print(f"Fetched {len(cands)} candidate articles. Failed feeds: {failed or 'none'}")
     if len(cands) < 15:
