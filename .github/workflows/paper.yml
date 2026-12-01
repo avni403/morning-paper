@@ -2,8 +2,13 @@ name: Morning Edition
 
 on:
   schedule:
-    - cron: "17 0 * * *"   # every day about 5:47 AM IST (00:17 UTC); usually arrives by ~6 AM
+    # GitHub's scheduler is best-effort and sometimes drops or delays runs, so there are backup times.
+    # Whichever fires first builds the paper; later ones notice it is done and skip.
+    - cron: "17 0 * * *"   # 5:47 AM IST
+    - cron: "47 1 * * *"   # 7:17 AM IST (backup)
+    - cron: "47 3 * * *"   # 9:17 AM IST (backup)
     - cron: "13 1 * * 0"   # Sundays 6:43 AM IST: weekly Ideas edition
+    - cron: "43 3 * * 0"   # Sundays 9:13 AM IST (backup)
   workflow_dispatch:
     inputs:
       mode:
@@ -15,6 +20,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: morning-edition
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -24,7 +33,7 @@ jobs:
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-      MODE: ${{ github.event.inputs.mode || (github.event.schedule == '13 1 * * 0' && 'weekly') || 'daily' }}
+      MODE: ${{ github.event.inputs.mode || (endsWith(github.event.schedule, '* * 0') && 'weekly') || 'daily' }}
     steps:
       - uses: actions/checkout@v4
 
