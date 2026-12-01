@@ -13,7 +13,8 @@ if not token or not chat_id:
 
 pdfs = sorted(Path(__file__).parent.glob("output/*.pdf"))
 if not pdfs:
-    sys.exit("No PDF found to send.")
+    print("No new PDF in this run (probably a backup run that was skipped). Nothing to send.")
+    sys.exit(0)
 
 for pdf in pdfs:
     if pdf.stem.startswith("ideas"):
