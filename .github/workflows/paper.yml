@@ -2,8 +2,8 @@ name: Morning Edition
 
 on:
   schedule:
-    - cron: "30 0 * * *"   # every day 6:00 AM IST (00:30 UTC)
-    - cron: "0 1 * * 0"    # Sundays 6:30 AM IST: weekly Ideas edition
+    - cron: "17 0 * * *"   # every day about 5:47 AM IST (00:17 UTC); usually arrives by ~6 AM
+    - cron: "13 1 * * 0"   # Sundays 6:43 AM IST: weekly Ideas edition
   workflow_dispatch:
     inputs:
       mode:
@@ -24,7 +24,7 @@ jobs:
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-      MODE: ${{ github.event.inputs.mode || (github.event.schedule == '0 1 * * 0' && 'weekly') || 'daily' }}
+      MODE: ${{ github.event.inputs.mode || (github.event.schedule == '13 1 * * 0' && 'weekly') || 'daily' }}
     steps:
       - uses: actions/checkout@v4
 
