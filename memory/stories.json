@@ -1,10 +1,10 @@
 {
-  "edition": 3,
+  "edition": 4,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
-      "summary": "Nvidia is enhancing AI export controls and creating new compliance roles following scrutiny over CEO Jensen Huang's conduct and chip sales.",
-      "last_update": "2026-12-01",
+      "summary": "Nvidia CEO and GC are meeting with lawmakers concerning AI chip sales to China and potential national security risks.",
+      "last_update": "2026-12-03",
       "first_seen": "2026-11-30"
     },
     "s_pakistan-deploys-troops-to-saudi-arabia-": {
@@ -27,14 +27,14 @@
     },
     "s_india-s-parliament-to-vote-on-expanding-": {
       "name": "India's Parliament to vote on expanding lower house, reserving seats for women",
-      "summary": "India's lower house passed bills to expand parliament and reserve seats for women, with concerns raised about electoral boundary redrawing.",
-      "last_update": "2026-12-01",
+      "summary": "Prime Minister Modi promoted a women's empowerment bill, while the opposition raised concerns about delimitation and power retention.",
+      "last_update": "2026-12-03",
       "first_seen": "2026-11-30"
     },
     "s_nvidia-ceo-jensen-huang-to-testify-befor": {
       "name": "Nvidia CEO Jensen Huang to testify before Congress this week",
-      "summary": "Nvidia CEO Jensen Huang testified to Congress, admitting personal mistakes and denying knowledge of Alice Huang's alleged spying.",
-      "last_update": "2026-12-01",
+      "summary": "Nvidia CEO Jensen Huang testified about chip diversion to China and his conduct, frequently claiming lack of recall, while his general counsel faces questioning.",
+      "last_update": "2026-12-03",
       "first_seen": "2026-11-30"
     },
     "s_india-s-astrobase-raises-75-million-for-": {
@@ -57,8 +57,8 @@
     },
     "s_sindarov-takes-lead-in-fide-world-champi": {
       "name": "Sindarov takes lead in FIDE World Championship after Gukesh's blunder",
-      "summary": "Javokhir Sindarov leads Gukesh Dommaraju 4-2 in the World Chess Championship after winning game six with a brilliant rook sacrifice.",
-      "last_update": "2026-12-01",
+      "summary": "Javokhir Sindarov leads Gukesh Dommaraju 5-2 in the World Chess Championship after a draw in game seven.",
+      "last_update": "2026-12-03",
       "first_seen": "2026-11-30"
     },
     "s_kim-jong-un-to-visit-china": {
@@ -81,10 +81,28 @@
     },
     "s_russia-strikes-key-ukrainian-bridge": {
       "name": "Russia strikes key Ukrainian bridge",
-      "summary": "Russia conducted a major daytime attack on Ukraine, hitting a key bridge near Cherkasy and causing casualties in Kyiv.",
-      "last_update": "2026-12-01",
+      "summary": "Kyiv's mayor warned that Russia is targeting Ukrainian cities after failing on the frontlines and requested more air defense from allies.",
+      "last_update": "2026-12-03",
       "first_seen": "2026-12-01"
+    },
+    "s_sanders-declares-ai-a-national-emergency": {
+      "name": "Sanders declares AI a national emergency",
+      "summary": "Senator Sanders declared AI a national emergency, citing expert warnings and calling for legislative action to pause its development.",
+      "last_update": "2026-12-03",
+      "first_seen": "2026-12-03"
+    },
+    "s_jio-partners-accenture-for-enterprise-ai": {
+      "name": "Jio partners Accenture for enterprise AI",
+      "summary": "Jio Platforms and Accenture are partnering with a $480 million joint venture to develop enterprise AI products, starting with Reliance group companies.",
+      "last_update": "2026-12-03",
+      "first_seen": "2026-12-03"
+    },
+    "s_rbi-mpc-meeting-on-friday": {
+      "name": "RBI MPC meeting on Friday",
+      "summary": "The RBI MPC meeting has begun, with expectations of a 25 bps repo rate hike due to inflation concerns.",
+      "last_update": "2026-12-03",
+      "first_seen": "2026-12-03"
     }
   },
-  "last_built": "2026-12-01"
+  "last_built": "2026-12-03"
 }
