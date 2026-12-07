@@ -1,5 +1,5 @@
 {
-  "edition": 7,
+  "edition": 8,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
@@ -15,20 +15,20 @@
     },
     "s_houthis-propose-ceasefire-and-port-acces": {
       "name": "Houthis propose ceasefire and port access in peace plan sent to Oman",
-      "summary": "Houthis have sent a peace proposal to Oman including a ceasefire and port access, while fighting continues in Yemen.",
-      "last_update": "2026-11-30",
+      "summary": "Zelensky warns UK of Russian animosity and financial system attacks, seeks frozen asset release, and offers to meet Putin at G20.",
+      "last_update": "2026-12-07",
       "first_seen": "2026-11-30"
     },
     "s_iran-s-double-tap-ship-attacks-aim-to-de": {
       "name": "Iran's 'double-tap' ship attacks aim to deter Strait of Hormuz transit",
-      "summary": "Iran's repeated 'double-tap' attacks on ships in the Strait of Hormuz are seen as a strategy to deter transit and assert control.",
-      "last_update": "2026-11-30",
+      "summary": "US military aircraft strikes LPG tanker M/T Fogas in Gulf of Oman after crew allegedly ignored blockade orders.",
+      "last_update": "2026-12-07",
       "first_seen": "2026-11-30"
     },
     "s_india-s-parliament-to-vote-on-expanding-": {
       "name": "India's Parliament to vote on expanding lower house, reserving seats for women",
-      "summary": "A highway tunnel fire in China killed 26 people after a truck's tire ignited, spreading to its cargo and blocking a bus.",
-      "last_update": "2026-12-05",
+      "summary": "India's new law reserves one-third of parliamentary seats for women, but deep-seated gender discrimination and sexual violence remain significant challenges.",
+      "last_update": "2026-12-07",
       "first_seen": "2026-11-30"
     },
     "s_nvidia-ceo-jensen-huang-to-testify-befor": {
@@ -57,8 +57,8 @@
     },
     "s_sindarov-takes-lead-in-fide-world-champi": {
       "name": "Sindarov takes lead in FIDE World Championship after Gukesh's blunder",
-      "summary": "Javokhir Sindarov leads Gukesh Dommaraju 5-2 in the World Chess Championship after a draw in game seven.",
-      "last_update": "2026-12-03",
+      "summary": "Sindarov leads Gukesh 6-4 after a draw in Game 10; four games remain in the World Chess Championship.",
+      "last_update": "2026-12-07",
       "first_seen": "2026-11-30"
     },
     "s_kim-jong-un-to-visit-china": {
@@ -104,6 +104,6 @@
       "first_seen": "2026-12-03"
     }
   },
-  "last_built": "2026-12-06",
+  "last_built": "2026-12-07",
   "last_weekly": "2026-12-06"
 }
