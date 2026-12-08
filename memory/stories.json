@@ -1,16 +1,16 @@
 {
-  "edition": 8,
+  "edition": 9,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
-      "summary": "Nvidia CEO Jensen Huang claimed ignorance 260 times during testimony, facing criticism for 'willful blindness' regarding national security and business dealings.",
-      "last_update": "2026-12-06",
+      "summary": "Nvidia lawyer confirmed a 'non-public' deal with China regarding the Mellanox acquisition and was unaware of CEO's alleged affair.",
+      "last_update": "2026-12-08",
       "first_seen": "2026-11-30"
     },
     "s_pakistan-deploys-troops-to-saudi-arabia-": {
       "name": "Pakistan deploys troops to Saudi Arabia amid Houthi attacks",
-      "summary": "Eight hostages were killed in an attack on a Pakistan mining project; three foreigners were among the dead.",
-      "last_update": "2026-12-06",
+      "summary": "Afghanistan reports three soldiers killed in a Pakistani air strike in Nimroz province, increasing border tensions.",
+      "last_update": "2026-12-08",
       "first_seen": "2026-11-30"
     },
     "s_houthis-propose-ceasefire-and-port-acces": {
@@ -75,8 +75,8 @@
     },
     "s_rupee-logs-best-month-in-eight-years-on-": {
       "name": "Rupee logs best month in eight years on foreign inflows",
-      "summary": "The Indian rupee achieved its best monthly gain in eight years in November, driven by foreign investment and lower oil prices.",
-      "last_update": "2026-11-30",
+      "summary": "Indian bonds rallied as oil prices fell and US Treasury yields decreased, with traders awaiting the Federal Reserve's policy decision.",
+      "last_update": "2026-12-08",
       "first_seen": "2026-11-30"
     },
     "s_russia-strikes-key-ukrainian-bridge": {
@@ -102,8 +102,14 @@
       "summary": "Indian government bonds rose as investors anticipated the RBI's policy decision, with expectations leaning towards a rate hike amidst inflation concerns.",
       "last_update": "2026-12-04",
       "first_seen": "2026-12-03"
+    },
+    "s_nvidia-s-secret-deal-with-beijing-regula": {
+      "name": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "Nvidia's non-public deal with China regarding Mellanox acquisition may have allowed Chinese AI labs to bypass export controls.",
+      "last_update": "2026-12-08",
+      "first_seen": "2026-12-08"
     }
   },
-  "last_built": "2026-12-07",
+  "last_built": "2026-12-08",
   "last_weekly": "2026-12-06"
 }
