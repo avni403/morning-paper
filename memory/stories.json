@@ -1,16 +1,16 @@
 {
-  "edition": 9,
+  "edition": 10,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
-      "summary": "Nvidia lawyer confirmed a 'non-public' deal with China regarding the Mellanox acquisition and was unaware of CEO's alleged affair.",
-      "last_update": "2026-12-08",
+      "summary": "A Chinese executive was charged with diverting billions in Nvidia AI chips to China via Megaspeed, violating export controls.",
+      "last_update": "2026-12-09",
       "first_seen": "2026-11-30"
     },
     "s_pakistan-deploys-troops-to-saudi-arabia-": {
       "name": "Pakistan deploys troops to Saudi Arabia amid Houthi attacks",
-      "summary": "Afghanistan reports three soldiers killed in a Pakistani air strike in Nimroz province, increasing border tensions.",
-      "last_update": "2026-12-08",
+      "summary": "Saudi Arabia's Kingdom Tower was damaged by a Houthi missile attack, injuring 13. Air defenses intercepted two missiles.",
+      "last_update": "2026-12-09",
       "first_seen": "2026-11-30"
     },
     "s_houthis-propose-ceasefire-and-port-acces": {
@@ -57,8 +57,8 @@
     },
     "s_sindarov-takes-lead-in-fide-world-champi": {
       "name": "Sindarov takes lead in FIDE World Championship after Gukesh's blunder",
-      "summary": "Sindarov leads Gukesh 6-4 after a draw in Game 10; four games remain in the World Chess Championship.",
-      "last_update": "2026-12-07",
+      "summary": "Javokhir Sindarov won Game 12 on his 21st birthday with a queen sacrifice, leading the World Championship match and needing one draw to win.",
+      "last_update": "2026-12-09",
       "first_seen": "2026-11-30"
     },
     "s_kim-jong-un-to-visit-china": {
@@ -87,8 +87,8 @@
     },
     "s_sanders-declares-ai-a-national-emergency": {
       "name": "Sanders declares AI a national emergency",
-      "summary": "Senator Sanders declared AI a national emergency, citing expert warnings and calling for legislative action to pause its development.",
-      "last_update": "2026-12-03",
+      "summary": "Microsoft warns AI risks could cause major harm by 2027 and urges global action, citing rapid self-improvement as a key concern.",
+      "last_update": "2026-12-09",
       "first_seen": "2026-12-03"
     },
     "s_jio-partners-accenture-for-enterprise-ai": {
@@ -108,8 +108,26 @@
       "summary": "Nvidia's non-public deal with China regarding Mellanox acquisition may have allowed Chinese AI labs to bypass export controls.",
       "last_update": "2026-12-08",
       "first_seen": "2026-12-08"
+    },
+    "s_far-right-afd-wins-power-in-german-state": {
+      "name": "Far-right AfD wins power in German state",
+      "summary": "An AfD leader became state premier in Saxony-Anhalt, the first far-right regional government leader since WWII. Chancellor Merz called it a 'turning-point'.",
+      "last_update": "2026-12-09",
+      "first_seen": "2026-12-09"
+    },
+    "s_israel-s-knesset-to-hold-confidence-vote": {
+      "name": "Israel's Knesset to hold confidence vote on new government",
+      "summary": "Gadi Eisenkot's emergency government faces a Knesset confidence vote Thursday, needing one more seat for a majority. Netanyahu is protesting.",
+      "last_update": "2026-12-09",
+      "first_seen": "2026-12-09"
+    },
+    "s_cricket-australia-may-recompense-smith-w": {
+      "name": "Cricket Australia May Recompense Smith, Warner if Punishment Deemed Unjust",
+      "summary": "Cricket Australia will consider recompensing Smith, Warner, and Bancroft based on a forum's findings regarding their 2018 punishments.",
+      "last_update": "2026-12-09",
+      "first_seen": "2026-12-09"
     }
   },
-  "last_built": "2026-12-08",
+  "last_built": "2026-12-09",
   "last_weekly": "2026-12-06"
 }
