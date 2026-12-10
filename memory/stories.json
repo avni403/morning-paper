@@ -1,10 +1,10 @@
 {
-  "edition": 11,
+  "edition": 12,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
-      "summary": "Nvidia warns of material fines for export compliance, acknowledges weak financial controls, and details China sales issues.",
-      "last_update": "2026-12-10",
+      "summary": "Unsealed texts suggest Alice Huang acted as a middleman in a conspiracy to smuggle Nvidia chips to China, with three men now facing prosecution.",
+      "last_update": "2026-12-11",
       "first_seen": "2026-11-30"
     },
     "s_pakistan-deploys-troops-to-saudi-arabia-": {
@@ -81,8 +81,8 @@
     },
     "s_russia-strikes-key-ukrainian-bridge": {
       "name": "Russia strikes key Ukrainian bridge",
-      "summary": "President Putin warned European allies of wider war risks during his annual news conference.",
-      "last_update": "2026-12-10",
+      "summary": "President Putin warned European allies of wider war risks during his annual news conference, signaling continued concerns over escalation.",
+      "last_update": "2026-12-11",
       "first_seen": "2026-12-01"
     },
     "s_sanders-declares-ai-a-national-emergency": {
@@ -111,14 +111,14 @@
     },
     "s_far-right-afd-wins-power-in-german-state": {
       "name": "Far-right AfD wins power in German state",
-      "summary": "Far-right AfD's regional win in Germany signals a major political shift, rattling Europe and ending a post-WWII norm.",
-      "last_update": "2026-12-10",
+      "summary": "AfD leader Ulrich Siegmund attended a meeting with German state premiers for the first time, marking a significant political shift.",
+      "last_update": "2026-12-11",
       "first_seen": "2026-12-09"
     },
     "s_israel-s-knesset-to-hold-confidence-vote": {
       "name": "Israel's Knesset to hold confidence vote on new government",
-      "summary": "Gadi Eisenkot's emergency government faces a Knesset confidence vote Thursday, needing one more seat for a majority. Netanyahu is protesting.",
-      "last_update": "2026-12-09",
+      "summary": "Gadi Eisenkot addressed the Knesset ahead of a confidence vote to unseat Netanyahu, becoming emotional discussing his son's death.",
+      "last_update": "2026-12-11",
       "first_seen": "2026-12-09"
     },
     "s_cricket-australia-may-recompense-smith-w": {
@@ -128,6 +128,6 @@
       "first_seen": "2026-12-09"
     }
   },
-  "last_built": "2026-12-10",
+  "last_built": "2026-12-11",
   "last_weekly": "2026-12-06"
 }
