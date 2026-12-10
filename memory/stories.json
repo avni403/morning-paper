@@ -1,10 +1,10 @@
 {
-  "edition": 10,
+  "edition": 11,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
-      "summary": "A Chinese executive was charged with diverting billions in Nvidia AI chips to China via Megaspeed, violating export controls.",
-      "last_update": "2026-12-09",
+      "summary": "Nvidia warns of material fines for export compliance, acknowledges weak financial controls, and details China sales issues.",
+      "last_update": "2026-12-10",
       "first_seen": "2026-11-30"
     },
     "s_pakistan-deploys-troops-to-saudi-arabia-": {
@@ -33,8 +33,8 @@
     },
     "s_nvidia-ceo-jensen-huang-to-testify-befor": {
       "name": "Nvidia CEO Jensen Huang to testify before Congress this week",
-      "summary": "Nvidia CEO Jensen Huang admitted to personal mistakes and chip smuggling during Senate grilling, facing ongoing investigations.",
-      "last_update": "2026-12-06",
+      "summary": "Nvidia CEO Jensen Huang's salary reduced to $1 through FY28; other executives received stock awards.",
+      "last_update": "2026-12-10",
       "first_seen": "2026-11-30"
     },
     "s_india-s-astrobase-raises-75-million-for-": {
@@ -81,8 +81,8 @@
     },
     "s_russia-strikes-key-ukrainian-bridge": {
       "name": "Russia strikes key Ukrainian bridge",
-      "summary": "A Russian missile attack on Kyiv killed two and wounded at least 11. The conflict continues with intensified Russian bombardments and warnings of potential spread.",
-      "last_update": "2026-12-05",
+      "summary": "President Putin warned European allies of wider war risks during his annual news conference.",
+      "last_update": "2026-12-10",
       "first_seen": "2026-12-01"
     },
     "s_sanders-declares-ai-a-national-emergency": {
@@ -111,8 +111,8 @@
     },
     "s_far-right-afd-wins-power-in-german-state": {
       "name": "Far-right AfD wins power in German state",
-      "summary": "An AfD leader became state premier in Saxony-Anhalt, the first far-right regional government leader since WWII. Chancellor Merz called it a 'turning-point'.",
-      "last_update": "2026-12-09",
+      "summary": "Far-right AfD's regional win in Germany signals a major political shift, rattling Europe and ending a post-WWII norm.",
+      "last_update": "2026-12-10",
       "first_seen": "2026-12-09"
     },
     "s_israel-s-knesset-to-hold-confidence-vote": {
@@ -128,6 +128,6 @@
       "first_seen": "2026-12-09"
     }
   },
-  "last_built": "2026-12-09",
+  "last_built": "2026-12-10",
   "last_weekly": "2026-12-06"
 }
