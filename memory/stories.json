@@ -1,5 +1,5 @@
 {
-  "edition": 13,
+  "edition": 14,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
@@ -45,8 +45,8 @@
     },
     "s_ai-stocks-plunge-with-coreweave-down-69-": {
       "name": "AI stocks plunge, with CoreWeave down 69.2%",
-      "summary": "Major AI stocks, including CoreWeave, SoftBank, and Nvidia, have fallen significantly from their peaks, with the selloff expected to continue.",
-      "last_update": "2026-11-30",
+      "summary": "OpenAI has reported a significant slowdown in revenue growth and missed targets in November, with potential causes including price cuts and product launches.",
+      "last_update": "2026-12-13",
       "first_seen": "2026-11-30"
     },
     "s_fide-world-championship-2026-game-6-deta": {
@@ -69,8 +69,8 @@
     },
     "s_israel-clears-stabilisation-force-to-ent": {
       "name": "Israel clears 'stabilisation' force to enter Gaza",
-      "summary": "Gadi Eisenkot is Israel's new prime minister. Trump congratulated him and invited him to the White House. Netanyahu vows to fight the new government.",
-      "last_update": "2026-12-12",
+      "summary": "A baby was delivered from a mother killed in an Israeli air strike in Gaza; strikes continue under new PM Eisenkot.",
+      "last_update": "2026-12-13",
       "first_seen": "2026-11-30"
     },
     "s_rupee-logs-best-month-in-eight-years-on-": {
@@ -81,14 +81,14 @@
     },
     "s_russia-strikes-key-ukrainian-bridge": {
       "name": "Russia strikes key Ukrainian bridge",
-      "summary": "Kremlin and President Trump announced a temporary holiday cease-fire in Ukraine and a large prisoner swap, including the release of a Russian journalist.",
-      "last_update": "2026-12-12",
+      "summary": "Ukraine and Russia support Trump-backed holiday ceasefires and a large prisoner swap, following recent deadly attacks.",
+      "last_update": "2026-12-13",
       "first_seen": "2026-12-01"
     },
     "s_sanders-declares-ai-a-national-emergency": {
       "name": "Sanders declares AI a national emergency",
-      "summary": "Microsoft warns AI risks could cause major harm by 2027 and urges global action, citing rapid self-improvement as a key concern.",
-      "last_update": "2026-12-09",
+      "summary": "Former AI safety employees are pushing for legislation to regulate AI development, citing internal concerns and competitive pressures.",
+      "last_update": "2026-12-13",
       "first_seen": "2026-12-03"
     },
     "s_jio-partners-accenture-for-enterprise-ai": {
@@ -126,8 +126,20 @@
       "summary": "Cricket Australia will consider recompensing Smith, Warner, and Bancroft based on a forum's findings regarding their 2018 punishments.",
       "last_update": "2026-12-09",
       "first_seen": "2026-12-09"
+    },
+    "s_eleven-killed-in-serbian-explosives-plan": {
+      "name": "Eleven killed in Serbian explosives plant blast",
+      "summary": "Explosions at a Serbian explosives plant killed at least 11 people and hospitalized over 100.",
+      "last_update": "2026-12-13",
+      "first_seen": "2026-12-13"
+    },
+    "s_belgian-government-resigns-after-budget-": {
+      "name": "Belgian government resigns after budget talks fail",
+      "summary": "Belgium's Prime Minister Bart De Wever resigned after his government failed to agree on the national budget, leading to caretaker status.",
+      "last_update": "2026-12-13",
+      "first_seen": "2026-12-13"
     }
   },
-  "last_built": "2026-12-12",
+  "last_built": "2026-12-13",
   "last_weekly": "2026-12-06"
 }
