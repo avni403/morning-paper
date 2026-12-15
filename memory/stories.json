@@ -1,10 +1,10 @@
 {
-  "edition": 16,
+  "edition": 17,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
-      "summary": "Nonprofit C4ADS reveals AI chip smuggling is more extensive than previously known, tracing millions in diverted Nvidia chips.",
-      "last_update": "2026-12-14",
+      "summary": "Nvidia has reportedly paused AI chip shipments to China, potentially due to investigations into CEO Jensen Huang and allegations of chip diversion.",
+      "last_update": "2026-12-16",
       "first_seen": "2026-11-30"
     },
     "s_pakistan-deploys-troops-to-saudi-arabia-": {
@@ -81,8 +81,8 @@
     },
     "s_russia-strikes-key-ukrainian-bridge": {
       "name": "Russia strikes key Ukrainian bridge",
-      "summary": "Ukraine and Russia support Trump-backed holiday ceasefires and a large prisoner swap, following recent deadly attacks.",
-      "last_update": "2026-12-13",
+      "summary": "Russia and Ukraine have begun their largest prisoner exchange of the war, with over 3,000 individuals expected to be swapped across two days.",
+      "last_update": "2026-12-16",
       "first_seen": "2026-12-01"
     },
     "s_sanders-declares-ai-a-national-emergency": {
@@ -162,8 +162,14 @@
       "summary": "OpenAI claims significant, interconnected breakthroughs in number theory, including the abc conjecture and Riemann hypothesis, using novel AI methods.",
       "last_update": "2026-12-15",
       "first_seen": "2026-12-15"
+    },
+    "s_india-us-reach-interim-trade-pact": {
+      "name": "India-US reach interim trade pact",
+      "summary": "India and the US have substantially concluded negotiations for an interim trade pact, with specific tariff benefits and purchase commitments outlined.",
+      "last_update": "2026-12-16",
+      "first_seen": "2026-12-16"
     }
   },
-  "last_built": "2026-12-15",
+  "last_built": "2026-12-16",
   "last_weekly": "2026-12-13"
 }
