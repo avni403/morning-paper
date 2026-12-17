@@ -1,10 +1,10 @@
 {
-  "edition": 17,
+  "edition": 18,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
-      "summary": "Nvidia has reportedly paused AI chip shipments to China, potentially due to investigations into CEO Jensen Huang and allegations of chip diversion.",
-      "last_update": "2026-12-16",
+      "summary": "Over $200 million worth of stolen Nvidia chips were recovered in California, with two suspects arrested.",
+      "last_update": "2026-12-17",
       "first_seen": "2026-11-30"
     },
     "s_pakistan-deploys-troops-to-saudi-arabia-": {
@@ -57,8 +57,8 @@
     },
     "s_sindarov-takes-lead-in-fide-world-champi": {
       "name": "Sindarov takes lead in FIDE World Championship after Gukesh's blunder",
-      "summary": "Javokhir Sindarov won Game 12 on his 21st birthday with a queen sacrifice, leading the World Championship match and needing one draw to win.",
-      "last_update": "2026-12-09",
+      "summary": "Javokhir Sindarov is the new FIDE world champion after defeating Gukesh Dommaraju 7.5-5.5 in the Salesforce FIDE World Championship 2026.",
+      "last_update": "2026-12-17",
       "first_seen": "2026-11-30"
     },
     "s_kim-jong-un-to-visit-china": {
@@ -69,8 +69,8 @@
     },
     "s_israel-clears-stabilisation-force-to-ent": {
       "name": "Israel clears 'stabilisation' force to enter Gaza",
-      "summary": "High carbon monoxide levels are preventing rescuers from reaching miners trapped underground in India after an explosion.",
-      "last_update": "2026-12-15",
+      "summary": "Four UN peacekeepers were killed by Israeli fire in southern Syria; Israel expressed regret and ordered an investigation.",
+      "last_update": "2026-12-17",
       "first_seen": "2026-11-30"
     },
     "s_rupee-logs-best-month-in-eight-years-on-": {
@@ -81,14 +81,14 @@
     },
     "s_russia-strikes-key-ukrainian-bridge": {
       "name": "Russia strikes key Ukrainian bridge",
-      "summary": "Russia and Ukraine have begun their largest prisoner exchange of the war, with over 3,000 individuals expected to be swapped across two days.",
-      "last_update": "2026-12-16",
+      "summary": "US envoys attended the second day of the largest Ukraine-Russia prisoner swap, bringing the total exchanged to 2,004 over two days.",
+      "last_update": "2026-12-17",
       "first_seen": "2026-12-01"
     },
     "s_sanders-declares-ai-a-national-emergency": {
       "name": "Sanders declares AI a national emergency",
-      "summary": "Former AI safety employees are pushing for legislation to regulate AI development, citing internal concerns and competitive pressures.",
-      "last_update": "2026-12-13",
+      "summary": "Former researchers allege OpenAI and Anthropic compromised safety standards due to competitive pressures and financial incentives.",
+      "last_update": "2026-12-17",
       "first_seen": "2026-12-03"
     },
     "s_jio-partners-accenture-for-enterprise-ai": {
@@ -165,11 +165,11 @@
     },
     "s_india-us-reach-interim-trade-pact": {
       "name": "India-US reach interim trade pact",
-      "summary": "India and the US have substantially concluded negotiations for an interim trade pact, with specific tariff benefits and purchase commitments outlined.",
-      "last_update": "2026-12-16",
+      "summary": "India and the EU signed an FTA, with potential benefits for Indian exports but concerns over EU regulations like CBAM impacting trade.",
+      "last_update": "2026-12-17",
       "first_seen": "2026-12-16"
     }
   },
-  "last_built": "2026-12-16",
+  "last_built": "2026-12-17",
   "last_weekly": "2026-12-13"
 }
