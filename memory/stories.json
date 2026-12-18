@@ -1,10 +1,10 @@
 {
-  "edition": 18,
+  "edition": 19,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
-      "summary": "Over $200 million worth of stolen Nvidia chips were recovered in California, with two suspects arrested.",
-      "last_update": "2026-12-17",
+      "summary": "US Commerce Secretary Lutnick rejected blame for Nvidia chip smuggling to China during a hearing, deflecting responsibility and expecting indictments for related individuals.",
+      "last_update": "2026-12-18",
       "first_seen": "2026-11-30"
     },
     "s_pakistan-deploys-troops-to-saudi-arabia-": {
@@ -21,8 +21,8 @@
     },
     "s_iran-s-double-tap-ship-attacks-aim-to-de": {
       "name": "Iran's 'double-tap' ship attacks aim to deter Strait of Hormuz transit",
-      "summary": "The EU has sanctioned Iran's IRGC cyber unit, Shahid Kaveh, for orchestrating widespread supermarket hacking attacks across Europe.",
-      "last_update": "2026-12-15",
+      "summary": "Oil prices are set for a weekly rise due to Iranian tanker attacks in the Middle East, while Russian oil processing remains low after Ukrainian drone strikes.",
+      "last_update": "2026-12-18",
       "first_seen": "2026-11-30"
     },
     "s_india-s-parliament-to-vote-on-expanding-": {
@@ -33,8 +33,8 @@
     },
     "s_nvidia-ceo-jensen-huang-to-testify-befor": {
       "name": "Nvidia CEO Jensen Huang to testify before Congress this week",
-      "summary": "Nvidia CEO Jensen Huang detailed a new compliance model to prevent chip diversion, involving system ownership and end-user tracking. He also addressed his past relationship with Alice Huang.",
-      "last_update": "2026-12-12",
+      "summary": "Commerce Secretary Lutnick proposed a rule to 'brick' export-restricted chips if they enter China, aiming to combat smuggling and increase company responsibility.",
+      "last_update": "2026-12-18",
       "first_seen": "2026-11-30"
     },
     "s_india-s-astrobase-raises-75-million-for-": {
@@ -168,8 +168,32 @@
       "summary": "India and the EU signed an FTA, with potential benefits for Indian exports but concerns over EU regulations like CBAM impacting trade.",
       "last_update": "2026-12-17",
       "first_seen": "2026-12-16"
+    },
+    "s_nature-retracts-gene-editing-animal-stud": {
+      "name": "Nature retracts gene-editing animal study after child's death",
+      "summary": "A Nature gene-editing animal study was retracted due to data inconsistencies and ethics approval issues, following a child's death after receiving the experimental treatment.",
+      "last_update": "2026-12-18",
+      "first_seen": "2026-12-18"
+    },
+    "s_egypt-to-train-new-gaza-police-force-und": {
+      "name": "Egypt to train new Gaza police force under Board of Peace deal",
+      "summary": "Egypt will train a new Gaza police force under a deal with Trump's Board of Peace and a US-backed administration, aiming to replace Hamas rule.",
+      "last_update": "2026-12-18",
+      "first_seen": "2026-12-18"
+    },
+    "s_deal-signed-for-egypt-to-train-new-gaza-": {
+      "name": "Deal signed for Egypt to train new Gaza police force",
+      "summary": "An agreement was signed for Egypt to train a new Gaza police force, a step towards replacing Hamas rule, with discussions involving multiple international parties.",
+      "last_update": "2026-12-18",
+      "first_seen": "2026-12-18"
+    },
+    "s_anthropic-offers-100-million-for-testing": {
+      "name": "Anthropic offers $100 million for testing AI-generated biology conjectures",
+      "summary": "Anthropic has released hundreds of AI-generated biological conjectures and is offering $100 million for their validation, potentially changing AI's role in scientific discovery.",
+      "last_update": "2026-12-18",
+      "first_seen": "2026-12-18"
     }
   },
-  "last_built": "2026-12-17",
+  "last_built": "2026-12-18",
   "last_weekly": "2026-12-13"
 }
