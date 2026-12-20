@@ -1,10 +1,10 @@
 {
-  "edition": 20,
+  "edition": 21,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
-      "summary": "US Commerce Secretary Lutnick rejected blame for Nvidia chip smuggling to China during a hearing, deflecting responsibility and expecting indictments for related individuals.",
-      "last_update": "2026-12-18",
+      "summary": "US blacklists 51 firms, including semiconductor and cloud companies, over national security concerns.",
+      "last_update": "2026-12-20",
       "first_seen": "2026-11-30"
     },
     "s_pakistan-deploys-troops-to-saudi-arabia-": {
@@ -45,8 +45,8 @@
     },
     "s_ai-stocks-plunge-with-coreweave-down-69-": {
       "name": "AI stocks plunge, with CoreWeave down 69.2%",
-      "summary": "AI training data from bankrupt companies, like Spirit Airlines' employee records, is being sold, raising privacy and re-identification concerns.",
-      "last_update": "2026-12-14",
+      "summary": "Tech stocks, especially AI-focused ones, face pressure in 2026 due to high spending and uncertain returns.",
+      "last_update": "2026-12-20",
       "first_seen": "2026-11-30"
     },
     "s_fide-world-championship-2026-game-6-deta": {
@@ -87,8 +87,8 @@
     },
     "s_sanders-declares-ai-a-national-emergency": {
       "name": "Sanders declares AI a national emergency",
-      "summary": "A second Google engineer has resigned citing AI safety concerns, highlighting fears about the rapid pace of development and the ability to maintain human control.",
-      "last_update": "2026-12-19",
+      "summary": "FAA controller criticizes AI system integration, citing confusion and frustration among staff.",
+      "last_update": "2026-12-20",
       "first_seen": "2026-12-03"
     },
     "s_jio-partners-accenture-for-enterprise-ai": {
@@ -129,8 +129,8 @@
     },
     "s_eleven-killed-in-serbian-explosives-plan": {
       "name": "Eleven killed in Serbian explosives plant blast",
-      "summary": "Explosions at a Serbian explosives plant killed at least 11 people and hospitalized over 100.",
-      "last_update": "2026-12-13",
+      "summary": "Serbia seeks international help for factory explosion investigation; US reportedly blames Russian spies.",
+      "last_update": "2026-12-20",
       "first_seen": "2026-12-13"
     },
     "s_belgian-government-resigns-after-budget-": {
@@ -212,6 +212,6 @@
       "first_seen": "2026-12-19"
     }
   },
-  "last_built": "2026-12-19",
+  "last_built": "2026-12-20",
   "last_weekly": "2026-12-13"
 }
