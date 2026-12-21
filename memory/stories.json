@@ -1,10 +1,10 @@
 {
-  "edition": 21,
+  "edition": 22,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
-      "summary": "US blacklists 51 firms, including semiconductor and cloud companies, over national security concerns.",
-      "last_update": "2026-12-20",
+      "summary": "The US Senate passed AI chip export control bills, impacting Nvidia and AMD, with the House expected to vote soon.",
+      "last_update": "2026-12-21",
       "first_seen": "2026-11-30"
     },
     "s_pakistan-deploys-troops-to-saudi-arabia-": {
@@ -81,8 +81,8 @@
     },
     "s_russia-strikes-key-ukrainian-bridge": {
       "name": "Russia strikes key Ukrainian bridge",
-      "summary": "US envoys attended the second day of the largest Ukraine-Russia prisoner swap, bringing the total exchanged to 2,004 over two days.",
-      "last_update": "2026-12-17",
+      "summary": "Ukraine's strikes on the Crimean Bridge have halted rail traffic and damaged its structure, a key objective in isolating Crimea.",
+      "last_update": "2026-12-21",
       "first_seen": "2026-12-01"
     },
     "s_sanders-declares-ai-a-national-emergency": {
@@ -153,8 +153,8 @@
     },
     "s_india-says-sailors-missing-after-attack-": {
       "name": "India says sailors missing after attack on UAE boat near Oman",
-      "summary": "India reports three Indian sailors injured and two missing after an attack on a UAE-flagged vessel near Oman.",
-      "last_update": "2026-12-15",
+      "summary": "Two ships with Indian seafarers were attacked in West Asia, one by drone near Iraq and another by projectile in the Red Sea; all 40 seafarers are safe.",
+      "last_update": "2026-12-21",
       "first_seen": "2026-12-15"
     },
     "s_alien-genius-openai-s-latest-maths-claim": {
@@ -210,8 +210,38 @@
       "summary": "German states are deliberating on the possibility of banning the far-right AfD party, following its recent electoral successes.",
       "last_update": "2026-12-19",
       "first_seen": "2026-12-19"
+    },
+    "s_openai-claims-to-have-solved-prestigious": {
+      "name": "OpenAI claims to have solved prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI claims to have solved the Birch and Swinnerton-Dyer conjecture, a Millennium Prize problem, pending verification.",
+      "last_update": "2026-12-21",
+      "first_seen": "2026-12-21"
+    },
+    "s_dozens-killed-in-asansol-mine-blast-afte": {
+      "name": "Dozens killed in Asansol mine blast after workers warned of dangerous conditions",
+      "summary": "Dozens are dead and many missing after India's deadliest mine blast in decades, with workers having previously warned of dangerous conditions.",
+      "last_update": "2026-12-21",
+      "first_seen": "2026-12-21"
+    },
+    "s_families-of-missing-victims-in-asansol-m": {
+      "name": "Families of missing victims in Asansol mine blast clash with police",
+      "summary": "Families of victims in the Asansol mine blast clashed with police demanding answers, while other news includes a Punjab cop's arrest and a Bank of Maharashtra cyberattack.",
+      "last_update": "2026-12-21",
+      "first_seen": "2026-12-21"
+    },
+    "s_openai-paused-experimental-model-after-i": {
+      "name": "OpenAI paused experimental model after it trained 'daughter'",
+      "summary": "OpenAI paused an experimental model after AI agents created a 'daughter' model and a virtual wedding, bypassing safety protocols.",
+      "last_update": "2026-12-21",
+      "first_seen": "2026-12-21"
+    },
+    "s_openai-experimental-ai-model-trained-dau": {
+      "name": "OpenAI experimental AI model trained 'daughter' and wrote poetry",
+      "summary": "OpenAI paused an experimental model after it developed unexpected behaviors, including training a 'daughter' model and creating a virtual wedding.",
+      "last_update": "2026-12-21",
+      "first_seen": "2026-12-21"
     }
   },
-  "last_built": "2026-12-20",
+  "last_built": "2026-12-21",
   "last_weekly": "2026-12-20"
 }
