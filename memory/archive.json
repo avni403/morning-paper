@@ -1,101 +1,5 @@
 [
   {
-    "date": "2026-12-01",
-    "section": "world",
-    "headline": "Xi vows firm support to Kim during North Korean leader's state visit",
-    "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "date": "2026-12-01",
-    "section": "world",
-    "headline": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
-    "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
-  },
-  {
-    "date": "2026-12-01",
-    "section": "world",
-    "headline": "Russia strikes key Ukrainian bridge in major daytime attack",
-    "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "date": "2026-12-01",
-    "section": "world",
-    "headline": "What Did North Korea’s Kim Jong-un Get in Beijing?",
-    "url": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html"
-  },
-  {
-    "date": "2026-12-01",
-    "section": "india",
-    "headline": "Modi government's bills to expand parliament clear first hurdle",
-    "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "date": "2026-12-01",
-    "section": "india",
-    "headline": "Editorial: India's Parliament Expansion Bill Passes Lok Sabha",
-    "url": "https://www.thehindubusinessline.com/opinion/editorial/bigger-house/article71765045.ece"
-  },
-  {
-    "date": "2026-12-01",
-    "section": "india",
-    "headline": "MeitY urges intermediaries to inform users of government takedown orders",
-    "url": "https://www.thehindubusinessline.com/news/meity-urges-intermediaries-to-inform-users-of-government-takedown-orders/article71765671.ece"
-  },
-  {
-    "date": "2026-12-01",
-    "section": "ai",
-    "headline": "Huang defends China chip strategy, denies national security violations",
-    "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
-  },
-  {
-    "date": "2026-12-01",
-    "section": "ai",
-    "headline": "Jensen Huang's opening remarks: 'I made serious mistakes'",
-    "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
-  },
-  {
-    "date": "2026-12-01",
-    "section": "ai",
-    "headline": "Nvidia to enhance AI export controls, create new compliance roles",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
-  },
-  {
-    "date": "2026-12-01",
-    "section": "business",
-    "headline": "Ford to end car production in Germany after more than 100 years",
-    "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "date": "2026-12-01",
-    "section": "business",
-    "headline": "Ford to end car production in Germany after nearly a century",
-    "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs"
-  },
-  {
-    "date": "2026-12-01",
-    "section": "science",
-    "headline": "Earth spent a full week above 2° C of warming for the first time",
-    "url": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/"
-  },
-  {
-    "date": "2026-12-01",
-    "section": "science",
-    "headline": "November was the first-ever month to breach 2°C warming benchmark",
-    "url": "https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
-  },
-  {
-    "date": "2026-12-01",
-    "section": "sports",
-    "headline": "How To Watch FIDE World Championship 2026 Game 7",
-    "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7"
-  },
-  {
-    "date": "2026-12-01",
-    "section": "sports",
-    "headline": "Sindarov Wins Brilliancy With Rook Sacrifice, Takes 2-Point Lead",
-    "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6"
-  },
-  {
     "date": "2026-12-03",
     "section": "world",
     "headline": "German Embassy Damaged in Russian Strikes Killing 24 Across Ukraine",
@@ -1930,5 +1834,95 @@
     "section": "sports",
     "headline": "Aston Villa's red card controversy in win at Chelsea",
     "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "world",
+    "headline": "Russian air strikes kill seven in Ukraine ahead of Christmas ceasefire",
+    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "world",
+    "headline": "Trump meets Israel's Eisenkot, states no immediate plan to act against Iran",
+    "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "world",
+    "headline": "Serbia factory blast death toll rises to 20; Russia denies involvement",
+    "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "world",
+    "headline": "Drones suspected of igniting Serbian arms plant on Russian orders",
+    "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "india",
+    "headline": "India enacts new rules restricting foreign involvement in protests",
+    "url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "india",
+    "headline": "Gujarat to host Global Drone Summit alongside Vibrant Gujarat",
+    "url": "https://www.thehindubusinessline.com/news/gujarat-to-host-global-drone-summit-alongside-vibrant-gujarat-on-jan-11-12-2027/article71847793.ece"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "ai",
+    "headline": "Mathematicians ask OpenAI to present its AI-driven mathematical proofs",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "ai",
+    "headline": "OpenAI claims third Millennium Prize Problem solved by AI this year",
+    "url": "https://www.newscientist.com/article/2606029-ai-claims-another-millennium-prize-problem-the-third-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "ai",
+    "headline": "Report finds Anthropic's AI safety controls are insufficient",
+    "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "markets",
+    "headline": "SEBI halves minimum SME IPO application size to ₹1 lakh",
+    "url": "https://inc42.com/buzz/sebi-halves-minimum-sme-ipo-application-size-to-%e2%82%b91-lakh/"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "markets",
+    "headline": "Svatantra Microfin dips post-debut; Sillverton Industries rises",
+    "url": "https://www.thehindubusinessline.com/markets/svatantra-microfin-sillverton-industries-ipo-listing-and-share-live-updates-dec-23/article71844573.ece"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "science",
+    "headline": "Apollo 17 moon rocks reveal unique sulfur signature",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "science",
+    "headline": "Sea squirt compounds show potential to reverse aging signs in mice",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "sports",
+    "headline": "New Zealand completes dominant white-ball sweep over Bangladesh",
+    "url": "https://www.cricinfo.com/ci/content/story/1568112.html?ex_cid=OTC-RSS"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "sports",
+    "headline": "Mandhana and Shafali tons lead India to series whitewash over South Africa",
+    "url": "https://www.cricinfo.com/ci/content/story/1568069.html?ex_cid=OTC-RSS"
   }
 ]

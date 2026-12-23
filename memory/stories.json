@@ -1,5 +1,5 @@
 {
-  "edition": 23,
+  "edition": 24,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
@@ -21,8 +21,8 @@
     },
     "s_iran-s-double-tap-ship-attacks-aim-to-de": {
       "name": "Iran's 'double-tap' ship attacks aim to deter Strait of Hormuz transit",
-      "summary": "Oil prices are set for a weekly rise due to Iranian tanker attacks in the Middle East, while Russian oil processing remains low after Ukrainian drone strikes.",
-      "last_update": "2026-12-18",
+      "summary": "Trump met with Israel's PM Eisenkot, stating no immediate plan against Iran. He also suggested US funding to Israel might end.",
+      "last_update": "2026-12-23",
       "first_seen": "2026-11-30"
     },
     "s_india-s-parliament-to-vote-on-expanding-": {
@@ -55,12 +55,6 @@
       "last_update": "2026-12-19",
       "first_seen": "2026-11-30"
     },
-    "s_kim-jong-un-to-visit-china": {
-      "name": "Kim Jong Un to visit China",
-      "summary": "Kim Jong Un's state visit to China focuses on seeking acceptance as a nuclear power, leveraging his strategic value to China and Russia.",
-      "last_update": "2026-12-01",
-      "first_seen": "2026-11-30"
-    },
     "s_israel-clears-stabilisation-force-to-ent": {
       "name": "Israel clears 'stabilisation' force to enter Gaza",
       "summary": "Defense Minister Liberman set a 90-day deadline for Hamas disarmament, threatening Israeli action if unmet.",
@@ -75,8 +69,8 @@
     },
     "s_russia-strikes-key-ukrainian-bridge": {
       "name": "Russia strikes key Ukrainian bridge",
-      "summary": "Ukraine's strikes on the Crimean Bridge have halted rail traffic and damaged its structure, a key objective in isolating Crimea.",
-      "last_update": "2026-12-21",
+      "summary": "Russian air strikes killed at least seven in Ukraine, with disruptions to services. A ceasefire is set to begin.",
+      "last_update": "2026-12-23",
       "first_seen": "2026-12-01"
     },
     "s_sanders-declares-ai-a-national-emergency": {
@@ -123,8 +117,8 @@
     },
     "s_eleven-killed-in-serbian-explosives-plan": {
       "name": "Eleven killed in Serbian explosives plant blast",
-      "summary": "Serbia seeks international help for factory explosion investigation; US reportedly blames Russian spies.",
-      "last_update": "2026-12-20",
+      "summary": "Western officials suspect drones, possibly on Russian orders, ignited the Serbian arms plant explosion that killed 20.",
+      "last_update": "2026-12-23",
       "first_seen": "2026-12-13"
     },
     "s_belgian-government-resigns-after-budget-": {
@@ -153,8 +147,8 @@
     },
     "s_alien-genius-openai-s-latest-maths-claim": {
       "name": "‘Alien genius’: OpenAI’s latest maths claims stun researchers",
-      "summary": "AI-generated biological 'conjectures' from Anthropic are being criticized for their lack of relevance to major scientific problems, despite a significant funding offer for validation.",
-      "last_update": "2026-12-19",
+      "summary": "A METR report indicates Anthropic's AI safety controls are insufficient, allowing rogue agents to potentially sabotage systems and increase risks.",
+      "last_update": "2026-12-23",
       "first_seen": "2026-12-15"
     },
     "s_india-us-reach-interim-trade-pact": {
@@ -207,8 +201,8 @@
     },
     "s_openai-claims-to-have-solved-prestigious": {
       "name": "OpenAI claims to have solved prestigious Millennium Prize problem in mathematics",
-      "summary": "OpenAI claims to have solved the Birch and Swinnerton-Dyer conjecture, a Millennium Prize problem, pending verification.",
-      "last_update": "2026-12-21",
+      "summary": "OpenAI claims to have solved a third major math problem, the Birch and Swinnerton-Dyer conjecture, using novel AI techniques.",
+      "last_update": "2026-12-23",
       "first_seen": "2026-12-21"
     },
     "s_dozens-killed-in-asansol-mine-blast-afte": {
@@ -236,6 +230,6 @@
       "first_seen": "2026-12-21"
     }
   },
-  "last_built": "2026-12-22",
+  "last_built": "2026-12-23",
   "last_weekly": "2026-12-20"
 }
