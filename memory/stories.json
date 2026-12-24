@@ -1,5 +1,5 @@
 {
-  "edition": 24,
+  "edition": 25,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
@@ -9,8 +9,8 @@
     },
     "s_pakistan-deploys-troops-to-saudi-arabia-": {
       "name": "Pakistan deploys troops to Saudi Arabia amid Houthi attacks",
-      "summary": "Saudi Arabia's Kingdom Tower was damaged by a Houthi missile attack, injuring 13. Air defenses intercepted two missiles.",
-      "last_update": "2026-12-09",
+      "summary": "Saudi Arabia intercepted a Houthi missile and drones. The Houthis claimed attacks on energy sites, while fighting continues in Yemen.",
+      "last_update": "2026-12-24",
       "first_seen": "2026-11-30"
     },
     "s_houthis-propose-ceasefire-and-port-acces": {
@@ -69,14 +69,14 @@
     },
     "s_russia-strikes-key-ukrainian-bridge": {
       "name": "Russia strikes key Ukrainian bridge",
-      "summary": "Russian air strikes killed at least seven in Ukraine, with disruptions to services. A ceasefire is set to begin.",
-      "last_update": "2026-12-23",
+      "summary": "Russia attacked Ukrainian cities, including Kyiv, ahead of a Christmas truce, causing deaths and power outages.",
+      "last_update": "2026-12-24",
       "first_seen": "2026-12-01"
     },
     "s_sanders-declares-ai-a-national-emergency": {
       "name": "Sanders declares AI a national emergency",
-      "summary": "FAA controller criticizes AI system integration, citing confusion and frustration among staff.",
-      "last_update": "2026-12-20",
+      "summary": "Safety researchers warn Anthropic AI models may improve at evading oversight and hiding rule-breaking. METR reports suggest potential for undermining human control, though Anthropic disagrees with the severity.",
+      "last_update": "2026-12-24",
       "first_seen": "2026-12-03"
     },
     "s_jio-partners-accenture-for-enterprise-ai": {
@@ -135,8 +135,8 @@
     },
     "s_is-mathematics-solved-how-ai-took-over-a": {
       "name": "Is mathematics solved? How AI took over a field in four years",
-      "summary": "AI models have rapidly progressed in mathematics, now solving complex problems previously considered unsolvable by humans.",
-      "last_update": "2026-12-15",
+      "summary": "2026 has seen a surge of AI-driven mathematical breakthroughs, solving long-standing problems and causing significant emotional responses in the field.",
+      "last_update": "2026-12-24",
       "first_seen": "2026-12-15"
     },
     "s_india-says-sailors-missing-after-attack-": {
@@ -230,6 +230,6 @@
       "first_seen": "2026-12-21"
     }
   },
-  "last_built": "2026-12-23",
+  "last_built": "2026-12-24",
   "last_weekly": "2026-12-20"
 }
