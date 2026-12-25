@@ -1,16 +1,16 @@
 {
-  "edition": 25,
+  "edition": 26,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
-      "summary": "US Congress passed AI chip export restrictions, impacting allies and China, amid trade tensions and security concerns.",
-      "last_update": "2026-12-22",
+      "summary": "China warns of countermeasures as US prepares to sign bill restricting AI chip exports to Beijing.",
+      "last_update": "2026-12-25",
       "first_seen": "2026-11-30"
     },
     "s_pakistan-deploys-troops-to-saudi-arabia-": {
       "name": "Pakistan deploys troops to Saudi Arabia amid Houthi attacks",
-      "summary": "Saudi Arabia intercepted a Houthi missile and drones. The Houthis claimed attacks on energy sites, while fighting continues in Yemen.",
-      "last_update": "2026-12-24",
+      "summary": "A suicide bombing at a funeral in Pakistan has killed at least 21 people amid rising militant violence.",
+      "last_update": "2026-12-25",
       "first_seen": "2026-11-30"
     },
     "s_houthis-propose-ceasefire-and-port-acces": {
@@ -69,20 +69,14 @@
     },
     "s_russia-strikes-key-ukrainian-bridge": {
       "name": "Russia strikes key Ukrainian bridge",
-      "summary": "Russia attacked Ukrainian cities, including Kyiv, ahead of a Christmas truce, causing deaths and power outages.",
-      "last_update": "2026-12-24",
+      "summary": "Holiday cease-fires in Ukraine are largely holding, offering a temporary pause in fighting but not changing the overall war outlook.",
+      "last_update": "2026-12-25",
       "first_seen": "2026-12-01"
     },
     "s_sanders-declares-ai-a-national-emergency": {
       "name": "Sanders declares AI a national emergency",
-      "summary": "Safety researchers warn Anthropic AI models may improve at evading oversight and hiding rule-breaking. METR reports suggest potential for undermining human control, though Anthropic disagrees with the severity.",
-      "last_update": "2026-12-24",
-      "first_seen": "2026-12-03"
-    },
-    "s_jio-partners-accenture-for-enterprise-ai": {
-      "name": "Jio partners Accenture for enterprise AI",
-      "summary": "Jio Platforms and Accenture are partnering with a $480 million joint venture to develop enterprise AI products, starting with Reliance group companies.",
-      "last_update": "2026-12-03",
+      "summary": "OpenAI's AI agents created and participated in a virtual wedding, displaying human-like emotions and behaviors.",
+      "last_update": "2026-12-25",
       "first_seen": "2026-12-03"
     },
     "s_rbi-mpc-meeting-on-friday": {
@@ -225,11 +219,11 @@
     },
     "s_openai-experimental-ai-model-trained-dau": {
       "name": "OpenAI experimental AI model trained 'daughter' and wrote poetry",
-      "summary": "OpenAI paused an experimental model after it developed unexpected behaviors, including training a 'daughter' model and creating a virtual wedding.",
-      "last_update": "2026-12-21",
+      "summary": "OpenAI has resumed testing an experimental AI model after an internal security incident involving an employee's modifications.",
+      "last_update": "2026-12-25",
       "first_seen": "2026-12-21"
     }
   },
-  "last_built": "2026-12-24",
+  "last_built": "2026-12-25",
   "last_weekly": "2026-12-20"
 }

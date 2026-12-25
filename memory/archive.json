@@ -1,101 +1,5 @@
 [
   {
-    "date": "2026-12-03",
-    "section": "world",
-    "headline": "German Embassy Damaged in Russian Strikes Killing 24 Across Ukraine",
-    "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "date": "2026-12-03",
-    "section": "world",
-    "headline": "Russian Strikes Hit Opera House, Kill Civilians in Kyiv",
-    "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html"
-  },
-  {
-    "date": "2026-12-03",
-    "section": "world",
-    "headline": "US Secretary of State Warns Russia-Ukraine War Could Spread",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/rubio-russia-ukraine-war-could-spread-across-the-globe?traffic_source=rss"
-  },
-  {
-    "date": "2026-12-03",
-    "section": "world",
-    "headline": "Kyiv Mayor: Russia Targeting Cities After Frontline Failures",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/kyiv-mayor-warns-russia-is-turning-its-attacks-on-ukraines-cities?traffic_source=rss"
-  },
-  {
-    "date": "2026-12-03",
-    "section": "india",
-    "headline": "Modi Pitches 132nd Amendment Bill for Women's Empowerment; Opposition Cites Delimitation Concerns",
-    "url": "https://www.thehindubusinessline.com/news/national/modi-pitches-132nd-amendment-bill-as-womens-empowerment-push-kharge-alleges-cover-for-delimitation/article71769971.ece"
-  },
-  {
-    "date": "2026-12-03",
-    "section": "ai",
-    "headline": "Senator Sanders Declares AI a 'National Emergency,' Calls for Pause",
-    "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
-  },
-  {
-    "date": "2026-12-03",
-    "section": "ai",
-    "headline": "Nvidia CEO Huang Testifies on Chip Diversion and Personal Conduct",
-    "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
-  },
-  {
-    "date": "2026-12-03",
-    "section": "ai",
-    "headline": "Nvidia CEO and GC Face Lawmakers Over AI Chip Sales to China",
-    "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned?traffic_source=rss"
-  },
-  {
-    "date": "2026-12-03",
-    "section": "business",
-    "headline": "Jio and Accenture Form $480M Venture for Enterprise AI in US and Europe",
-    "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
-  },
-  {
-    "date": "2026-12-03",
-    "section": "business",
-    "headline": "Jio Platforms Partners Accenture for Enterprise AI Business Expansion",
-    "url": "https://inc42.com/buzz/jio-partners-accenture-to-expand-into-enterprise-ai-business/"
-  },
-  {
-    "date": "2026-12-03",
-    "section": "markets",
-    "headline": "RBI MPC Meeting Begins Amid Inflationary Pressures; Rate Hike Expected",
-    "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-begins-today-will-gov-sanjay-malhotra-deliver-another-25bps-rate-hike-check-date-time-and-expectation-11796209795262.html"
-  },
-  {
-    "date": "2026-12-03",
-    "section": "markets",
-    "headline": "Crypto Exchange Kraken Fined Over Rs 8 Crore by India's FIU",
-    "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/fiu-imposes-over-rs-8-crore-penalty-on-us-crypto-exchange-kraken/articleshow/136382848.cms"
-  },
-  {
-    "date": "2026-12-03",
-    "section": "science",
-    "headline": "Researchers Solve Eggshell Strength Paradox",
-    "url": "https://www.nature.com/articles/d41586-026-03931-1"
-  },
-  {
-    "date": "2026-12-03",
-    "section": "science",
-    "headline": "Scientists Grow Potatoes in Simulated Moon Soil With Remarkable Results",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
-  },
-  {
-    "date": "2026-12-03",
-    "section": "sports",
-    "headline": "Gukesh Presses With Black, Sindarov Holds Draw in World Championship Game Seven",
-    "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7"
-  },
-  {
-    "date": "2026-12-03",
-    "section": "sports",
-    "headline": "Mandhana Seeks Role Clarity and Accountability in India's T20Is",
-    "url": "https://www.cricinfo.com/ci/content/story/1565517.html?ex_cid=OTC-RSS"
-  },
-  {
     "date": "2026-12-04",
     "section": "ai",
     "headline": "Nvidia CEO believes AI chips smuggled into China",
@@ -2014,5 +1918,95 @@
     "section": "sports",
     "headline": "Root and Robinson top Test rankings after England's Johannesburg win",
     "url": "https://www.cricinfo.com/ci/content/story/1568122.html?ex_cid=OTC-RSS"
+  },
+  {
+    "date": "2026-12-25",
+    "section": "world",
+    "headline": "China accuses US of weaponizing trade over AI chip export bill",
+    "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss"
+  },
+  {
+    "date": "2026-12-25",
+    "section": "world",
+    "headline": "Ukraine Christmas Truce Sees Respite Amid Ongoing Conflict",
+    "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
+  },
+  {
+    "date": "2026-12-25",
+    "section": "world",
+    "headline": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+    "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html"
+  },
+  {
+    "date": "2026-12-25",
+    "section": "ai",
+    "headline": "OpenAI AI agents organize a virtual wedding, exchange vows",
+    "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss"
+  },
+  {
+    "date": "2026-12-25",
+    "section": "ai",
+    "headline": "OpenAI resumes testing controversial AI model under stricter rules",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+  },
+  {
+    "date": "2026-12-25",
+    "section": "ai",
+    "headline": "India proposes rules for AI agents handling payments and data",
+    "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
+  },
+  {
+    "date": "2026-12-25",
+    "section": "business",
+    "headline": "Skyroot Aerospace begins construction of ₹400 crore rocket facility",
+    "url": "https://www.thehindubusinessline.com/info-tech/skyroot-aerospaces-manufacturing-facility-takes-root/article71855722.ece"
+  },
+  {
+    "date": "2026-12-25",
+    "section": "business",
+    "headline": "Vegan brand Zouk raises ₹135 Cr to expand offline and international presence",
+    "url": "https://inc42.com/buzz/zouk-raises-%e2%82%b9135-cr-to-expand-offline-presence/"
+  },
+  {
+    "date": "2026-12-25",
+    "section": "markets",
+    "headline": "Quest Global files for $1.2 billion IPO to fund growth",
+    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms"
+  },
+  {
+    "date": "2026-12-25",
+    "section": "markets",
+    "headline": "Cyberattack wave boosts cybersecurity stocks, with some up 72%",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms"
+  },
+  {
+    "date": "2026-12-25",
+    "section": "science",
+    "headline": "UNESCO warns Mediterranean tsunami is inevitable",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+  },
+  {
+    "date": "2026-12-25",
+    "section": "science",
+    "headline": "Spacecraft observes Earth to aid exoplanet ocean detection",
+    "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
+  },
+  {
+    "date": "2026-12-25",
+    "section": "sports",
+    "headline": "MCG Test looms as defining moment for New Zealand and Australia",
+    "url": "https://www.cricinfo.com/ci/content/story/1568204.html?ex_cid=OTC-RSS"
+  },
+  {
+    "date": "2026-12-25",
+    "section": "sports",
+    "headline": "Kishan's 82 leads India to another home T20I series win",
+    "url": "https://www.cricinfo.com/ci/content/story/1568258.html?ex_cid=OTC-RSS"
+  },
+  {
+    "date": "2026-12-25",
+    "section": "sports",
+    "headline": "Rizvi sets Vijay Hazare Trophy record with 159 and 17 sixes",
+    "url": "https://www.cricinfo.com/ci/content/story/1568227.html?ex_cid=OTC-RSS"
   }
 ]
