@@ -1,101 +1,5 @@
 [
   {
-    "date": "2026-12-04",
-    "section": "ai",
-    "headline": "Nvidia CEO believes AI chips smuggled into China",
-    "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "date": "2026-12-04",
-    "section": "world",
-    "headline": "Russia strikes Kyiv shopping centre; deadly attacks continue",
-    "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "date": "2026-12-04",
-    "section": "world",
-    "headline": "Kyiv faces relentless Russian strikes, including on opera house",
-    "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html"
-  },
-  {
-    "date": "2026-12-04",
-    "section": "world",
-    "headline": "Zelenskyy urges faster US interceptor missile deliveries amid Russian attacks",
-    "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss"
-  },
-  {
-    "date": "2026-12-04",
-    "section": "world",
-    "headline": "Ukraine commanders propose plan to break front-line deadlock",
-    "url": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html"
-  },
-  {
-    "date": "2026-12-04",
-    "section": "india",
-    "headline": "Modi consolidates power in India after parliamentary struggle",
-    "url": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html"
-  },
-  {
-    "date": "2026-12-04",
-    "section": "india",
-    "headline": "Anthropic to establish frontier AI lab in India by early 2027",
-    "url": "https://inc42.com/buzz/anthropic-to-set-up-a-frontier-ai-lab-in-india-by-early-2027/"
-  },
-  {
-    "date": "2026-12-04",
-    "section": "india",
-    "headline": "Karnataka proposes AI university with industry involvement",
-    "url": "https://www.thehindubusinessline.com/news/education/karnataka-introduces-bill-to-establish-ai-university-with-major-industry-participation/article71774464.ece"
-  },
-  {
-    "date": "2026-12-04",
-    "section": "ai",
-    "headline": "Nvidia CEO acknowledges AI chip smuggling via complex supply chain",
-    "url": "https://www.thehindubusinessline.com/info-tech/jensen-huang-acknowledges-nvidia-chips-were-smuggled-through-a-complex-supply-chain/article71774457.ece"
-  },
-  {
-    "date": "2026-12-04",
-    "section": "ai",
-    "headline": "Nvidia CEO's credibility questioned in Senate hearing on chip diversion",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
-  },
-  {
-    "date": "2026-12-04",
-    "section": "business",
-    "headline": "AI governance startup Isomorph raises $3.5 million seed funding",
-    "url": "https://inc42.com/buzz/ai-startup-isomorph-nets-3-5-mn-to-accelerate-gtm-efforts/"
-  },
-  {
-    "date": "2026-12-04",
-    "section": "business",
-    "headline": "Aikido Security quadruples valuation to $4 billion",
-    "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
-  },
-  {
-    "date": "2026-12-04",
-    "section": "markets",
-    "headline": "India bonds rise ahead of RBI policy decision",
-    "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-higher-as-bulls-step-in-before-rbi-policy-decision/articleshow/136420113.cms"
-  },
-  {
-    "date": "2026-12-04",
-    "section": "markets",
-    "headline": "FPIs turn cautious before RBI policy, ending buying streak",
-    "url": "https://www.livemint.com/market/fpis-turn-cautious-ahead-of-rbi-mpc-policy-decision-11796312250192.html"
-  },
-  {
-    "date": "2026-12-04",
-    "section": "science",
-    "headline": "Lean software verifies AI-driven mathematical breakthroughs",
-    "url": "https://www.nature.com/articles/d41586-026-03876-5"
-  },
-  {
-    "date": "2026-12-04",
-    "section": "science",
-    "headline": "New drug shows promise in preventing early breast cancer recurrence",
-    "url": "https://www.nature.com/articles/d41586-026-03902-6"
-  },
-  {
     "date": "2026-12-05",
     "section": "ai",
     "headline": "Nvidia CEO's testimony raises new questions on chip smuggling, personal conduct",
@@ -2008,5 +1912,77 @@
     "section": "sports",
     "headline": "Rizvi sets Vijay Hazare Trophy record with 159 and 17 sixes",
     "url": "https://www.cricinfo.com/ci/content/story/1568227.html?ex_cid=OTC-RSS"
+  },
+  {
+    "date": "2026-12-26",
+    "section": "world",
+    "headline": "Kyiv attacked by missiles as Christmas ceasefire ends",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss"
+  },
+  {
+    "date": "2026-12-26",
+    "section": "world",
+    "headline": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
+    "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+  },
+  {
+    "date": "2026-12-26",
+    "section": "world",
+    "headline": "China warns of global economic chaos over US chip law",
+    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "date": "2026-12-26",
+    "section": "world",
+    "headline": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+    "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  },
+  {
+    "date": "2026-12-26",
+    "section": "ai",
+    "headline": "2026 saw AI researchers 'pace-quitting' over safety concerns",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+  },
+  {
+    "date": "2026-12-26",
+    "section": "ai",
+    "headline": "King Charles Warns of A.I. Dangers in Christmas Address",
+    "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html"
+  },
+  {
+    "date": "2026-12-26",
+    "section": "ai",
+    "headline": "Pope Leo Warns About Artificial Intelligence at Christmas",
+    "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html"
+  },
+  {
+    "date": "2026-12-26",
+    "section": "business",
+    "headline": "Indian Startups Raised $184.7 Mn This Week Amid Funding Slowdown",
+    "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/"
+  },
+  {
+    "date": "2026-12-26",
+    "section": "markets",
+    "headline": "India's 2026 New-Age Tech IPOs Showed Uneven Performance",
+    "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/"
+  },
+  {
+    "date": "2026-12-26",
+    "section": "markets",
+    "headline": "Transline Technologies IPO Opens December 28 Amid Positive Cash Flow",
+    "url": "https://www.livemint.com/market/ipo/transline-technologies-ipo-opens-soon-key-dates-price-band-review-other-news-as-ai-company-cash-flow-turns-positive-11798262533274.html"
+  },
+  {
+    "date": "2026-12-26",
+    "section": "sports",
+    "headline": "Jamieson takes 100th Test wicket before rain halts play",
+    "url": "https://www.cricinfo.com/ci/content/story/1568334.html?ex_cid=OTC-RSS"
+  },
+  {
+    "date": "2026-12-26",
+    "section": "sports",
+    "headline": "Shreyanka Patil scores record runs in an over in women's List-A cricket",
+    "url": "https://www.cricinfo.com/ci/content/story/1568323.html?ex_cid=OTC-RSS"
   }
 ]

@@ -1,10 +1,10 @@
 {
-  "edition": 26,
+  "edition": 27,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
-      "summary": "China warns of countermeasures as US prepares to sign bill restricting AI chip exports to Beijing.",
-      "last_update": "2026-12-25",
+      "summary": "President Trump will sign new US restrictions on AI chip exports to China. He also indicated a decision on potential military action against Cuba is forthcoming.",
+      "last_update": "2026-12-26",
       "first_seen": "2026-11-30"
     },
     "s_pakistan-deploys-troops-to-saudi-arabia-": {
@@ -69,20 +69,14 @@
     },
     "s_russia-strikes-key-ukrainian-bridge": {
       "name": "Russia strikes key Ukrainian bridge",
-      "summary": "Holiday cease-fires in Ukraine are largely holding, offering a temporary pause in fighting but not changing the overall war outlook.",
-      "last_update": "2026-12-25",
+      "summary": "Kyiv experienced missile attacks after a ceasefire ended, with casualties and infrastructure damage reported. Both sides accused each other of violations during the truce.",
+      "last_update": "2026-12-26",
       "first_seen": "2026-12-01"
     },
     "s_sanders-declares-ai-a-national-emergency": {
       "name": "Sanders declares AI a national emergency",
-      "summary": "OpenAI's AI agents created and participated in a virtual wedding, displaying human-like emotions and behaviors.",
-      "last_update": "2026-12-25",
-      "first_seen": "2026-12-03"
-    },
-    "s_rbi-mpc-meeting-on-friday": {
-      "name": "RBI MPC meeting on Friday",
-      "summary": "Indian government bonds rose as investors anticipated the RBI's policy decision, with expectations leaning towards a rate hike amidst inflation concerns.",
-      "last_update": "2026-12-04",
+      "summary": "Pope Leo XIV warned about artificial intelligence and highlighted the plight of children in war zones during his Christmas address.",
+      "last_update": "2026-12-26",
       "first_seen": "2026-12-03"
     },
     "s_nvidia-s-secret-deal-with-beijing-regula": {
@@ -224,6 +218,6 @@
       "first_seen": "2026-12-21"
     }
   },
-  "last_built": "2026-12-25",
+  "last_built": "2026-12-26",
   "last_weekly": "2026-12-20"
 }
