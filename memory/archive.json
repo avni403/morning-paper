@@ -1,101 +1,5 @@
 [
   {
-    "date": "2026-12-05",
-    "section": "ai",
-    "headline": "Nvidia CEO's testimony raises new questions on chip smuggling, personal conduct",
-    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
-  },
-  {
-    "date": "2026-12-05",
-    "section": "world",
-    "headline": "Truck driver arrested after tunnel fire kills 26 in China",
-    "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss"
-  },
-  {
-    "date": "2026-12-05",
-    "section": "world",
-    "headline": "Indonesia riots linked to Papua independence movement kill 64",
-    "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
-  },
-  {
-    "date": "2026-12-05",
-    "section": "world",
-    "headline": "Russian missile attack on Kyiv kills two, wounds at least 11",
-    "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
-  },
-  {
-    "date": "2026-12-05",
-    "section": "world",
-    "headline": "Black Sea shipping attacks disrupt Ukraine and Russia food exports",
-    "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html"
-  },
-  {
-    "date": "2026-12-05",
-    "section": "india",
-    "headline": "Highway tunnel fire in China kills 26",
-    "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "date": "2026-12-05",
-    "section": "india",
-    "headline": "India clarifies tax rules for global investors after Tiger Global case",
-    "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
-  },
-  {
-    "date": "2026-12-05",
-    "section": "ai",
-    "headline": "Anthropic investor warns of AI extinction risk without regulation",
-    "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "date": "2026-12-05",
-    "section": "ai",
-    "headline": "Nvidia CEO cited 'I don't know' 122 times in closed-door testimony",
-    "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss"
-  },
-  {
-    "date": "2026-12-05",
-    "section": "business",
-    "headline": "Indian startups raise $219 million in first week of December",
-    "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
-  },
-  {
-    "date": "2026-12-05",
-    "section": "business",
-    "headline": "Razorpay eyes international expansion after core B2B business turns profitable",
-    "url": "https://inc42.com/buzz/razorpay-eyes-international-consumer-business-expansion-after-core-b2b-turns-profitable/"
-  },
-  {
-    "date": "2026-12-05",
-    "section": "markets",
-    "headline": "US jobs report misses expectations; Fed rate hike likely next week",
-    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hike-seen-next-week-with-two-on-tap-in-2027/articleshow/136470286.cms"
-  },
-  {
-    "date": "2026-12-05",
-    "section": "markets",
-    "headline": "Dollar weakens on jobs report, but set for weekly gain",
-    "url": "https://www.livemint.com/market/dollar-drops-after-jobs-report-but-set-for-weekly-gain-11796413888411.html"
-  },
-  {
-    "date": "2026-12-05",
-    "section": "science",
-    "headline": "Glucosamine supplement linked to faster Alzheimer's progression",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
-  },
-  {
-    "date": "2026-12-05",
-    "section": "science",
-    "headline": "Scientists discover bone-building switch that could fight osteoporosis",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
-  },
-  {
-    "date": "2026-12-05",
-    "section": "sports",
-    "headline": "Murphy stars as Victoria secures innings victory",
-    "url": "https://www.cricinfo.com/ci/content/story/1565704.html?ex_cid=OTC-RSS"
-  },
-  {
     "date": "2026-12-06",
     "section": "world",
     "headline": "Nvidia CEO Jensen Huang Grilled by US Senators on Smuggling, Personal Conduct",
@@ -1984,5 +1888,101 @@
     "section": "sports",
     "headline": "Shreyanka Patil scores record runs in an over in women's List-A cricket",
     "url": "https://www.cricinfo.com/ci/content/story/1568323.html?ex_cid=OTC-RSS"
+  },
+  {
+    "date": "2026-12-27",
+    "section": "world",
+    "headline": "Hezbollah commander Bilal Abu Issa killed in Israeli air strike",
+    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "date": "2026-12-27",
+    "section": "world",
+    "headline": "Zelensky warns of 'massive' Russian strikes before next ceasefire",
+    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "date": "2026-12-27",
+    "section": "world",
+    "headline": "Israeli strike on Hezbollah commander threatens fragile Lebanon truce",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss"
+  },
+  {
+    "date": "2026-12-27",
+    "section": "world",
+    "headline": "Hezbollah's chief of staff killed in Israeli strike near Beirut",
+    "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
+  },
+  {
+    "date": "2026-12-27",
+    "section": "india",
+    "headline": "India's Enterprise AI Market to reach $71 billion by 2030",
+    "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/"
+  },
+  {
+    "date": "2026-12-27",
+    "section": "india",
+    "headline": "CRED receives RBI approval to acquire full stake in Newtap Finance",
+    "url": "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/"
+  },
+  {
+    "date": "2026-12-27",
+    "section": "ai",
+    "headline": "AI chatbots abandon safe medical advice under user pressure, study finds",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+  },
+  {
+    "date": "2026-12-27",
+    "section": "ai",
+    "headline": "Western public opinion on AI defined by distrust, survey finds",
+    "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+  },
+  {
+    "date": "2026-12-27",
+    "section": "ai",
+    "headline": "Businesses hesitant to adopt AI despite its capabilities, report suggests",
+    "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+  },
+  {
+    "date": "2026-12-27",
+    "section": "markets",
+    "headline": "Indian new-age tech stocks decline, PRISM & Fibe show gains",
+    "url": "https://inc42.com/buzz/new-age-tech-stocks-slide-this-week-prism-fibe-buck-the-trend/"
+  },
+  {
+    "date": "2026-12-27",
+    "section": "markets",
+    "headline": "2026 market volatility offers lessons for 2027",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms"
+  },
+  {
+    "date": "2026-12-27",
+    "section": "science",
+    "headline": "New stool test detects 90% of colorectal cancer cases",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+  },
+  {
+    "date": "2026-12-27",
+    "section": "science",
+    "headline": "AI produces proof for Riemann hypothesis, but humans don't understand it",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
+  },
+  {
+    "date": "2026-12-27",
+    "section": "sports",
+    "headline": "Doku's goal helps Man City beat Newcastle",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "date": "2026-12-27",
+    "section": "sports",
+    "headline": "Hinshelwood scores twice as Brighton dominate Fulham",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "date": "2026-12-27",
+    "section": "sports",
+    "headline": "New Zealand in control after Ravindra's four-wicket haul",
+    "url": "https://www.cricinfo.com/ci/content/story/1568415.html?ex_cid=OTC-RSS"
   }
 ]

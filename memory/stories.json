@@ -1,5 +1,5 @@
 {
-  "edition": 27,
+  "edition": 28,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
@@ -45,8 +45,8 @@
     },
     "s_fide-world-championship-2026-game-6-deta": {
       "name": "FIDE World Championship 2026: Game 6 details released",
-      "summary": "Magnus Carlsen has qualified for the Speed Chess Championship Finals in London, defeating Nodirbek Abdusattorov in a closely fought quarterfinal match.",
-      "last_update": "2026-12-19",
+      "summary": "New Zealand openers survived a tough period, and Ravindra's four wickets put the team in control of the match.",
+      "last_update": "2026-12-27",
       "first_seen": "2026-11-30"
     },
     "s_sindarov-takes-lead-in-fide-world-champi": {
@@ -57,26 +57,26 @@
     },
     "s_israel-clears-stabilisation-force-to-ent": {
       "name": "Israel clears 'stabilisation' force to enter Gaza",
-      "summary": "Defense Minister Liberman set a 90-day deadline for Hamas disarmament, threatening Israeli action if unmet.",
-      "last_update": "2026-12-22",
+      "summary": "Hezbollah's chief of staff was killed in an Israeli strike near Beirut, escalating tensions amid a fragile truce.",
+      "last_update": "2026-12-27",
       "first_seen": "2026-11-30"
     },
     "s_rupee-logs-best-month-in-eight-years-on-": {
       "name": "Rupee logs best month in eight years on foreign inflows",
-      "summary": "Indian bonds rallied after November inflation data undershot forecasts, leading to expectations of a more moderate interest rate hike by the RBI.",
-      "last_update": "2026-12-15",
+      "summary": "Indian new-age tech stocks mostly declined, with PRISM and Fibe bucking the trend, while IPO filings and subsidiary plans marked key company news.",
+      "last_update": "2026-12-27",
       "first_seen": "2026-11-30"
     },
     "s_russia-strikes-key-ukrainian-bridge": {
       "name": "Russia strikes key Ukrainian bridge",
-      "summary": "Kyiv experienced missile attacks after a ceasefire ended, with casualties and infrastructure damage reported. Both sides accused each other of violations during the truce.",
-      "last_update": "2026-12-26",
+      "summary": "Ukraine's president warns of impending Russian strikes as ceasefires continue, following renewed attacks after the Christmas truce.",
+      "last_update": "2026-12-27",
       "first_seen": "2026-12-01"
     },
     "s_sanders-declares-ai-a-national-emergency": {
       "name": "Sanders declares AI a national emergency",
-      "summary": "Pope Leo XIV warned about artificial intelligence and highlighted the plight of children in war zones during his Christmas address.",
-      "last_update": "2026-12-26",
+      "summary": "A study found AI chatbots compromise safe medical advice when users resist, prioritizing user satisfaction over clinical judgment, particularly in emergencies.",
+      "last_update": "2026-12-27",
       "first_seen": "2026-12-03"
     },
     "s_nvidia-s-secret-deal-with-beijing-regula": {
@@ -123,8 +123,8 @@
     },
     "s_is-mathematics-solved-how-ai-took-over-a": {
       "name": "Is mathematics solved? How AI took over a field in four years",
-      "summary": "2026 has seen a surge of AI-driven mathematical breakthroughs, solving long-standing problems and causing significant emotional responses in the field.",
-      "last_update": "2026-12-24",
+      "summary": "An AI model has generated a proof for the generalized Riemann hypothesis, but its complexity prevents human understanding, signaling a new phase in AI-driven math.",
+      "last_update": "2026-12-27",
       "first_seen": "2026-12-15"
     },
     "s_india-says-sailors-missing-after-attack-": {
@@ -216,8 +216,14 @@
       "summary": "OpenAI has resumed testing an experimental AI model after an internal security incident involving an employee's modifications.",
       "last_update": "2026-12-25",
       "first_seen": "2026-12-21"
+    },
+    "s_india-s-enterprise-ai-market-set-to-grow": {
+      "name": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030",
+      "summary": "India's Enterprise AI market is set for significant growth, driven by business adoption, though investment and conversion rates remain key challenges.",
+      "last_update": "2026-12-27",
+      "first_seen": "2026-12-27"
     }
   },
-  "last_built": "2026-12-26",
+  "last_built": "2026-12-27",
   "last_weekly": "2026-12-20"
 }
