@@ -1,83 +1,5 @@
 [
   {
-    "date": "2026-12-06",
-    "section": "world",
-    "headline": "Nvidia CEO Jensen Huang Grilled by US Senators on Smuggling, Personal Conduct",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/jensen-huang-grilled-by-us-senators-confessions-chip-smuggling-unanswered-questions/videoshow/136479101.cms"
-  },
-  {
-    "date": "2026-12-06",
-    "section": "world",
-    "headline": "Insurgents Kill 8 Hostages in Pakistan Mining Project Attack",
-    "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
-  },
-  {
-    "date": "2026-12-06",
-    "section": "world",
-    "headline": "Israel Claims Killing of Hamas Commander Nafez Sabih in Gaza",
-    "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss"
-  },
-  {
-    "date": "2026-12-06",
-    "section": "world",
-    "headline": "China Reacts to Huang's Congressional Testimony with Sympathy and Indignation",
-    "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html"
-  },
-  {
-    "date": "2026-12-06",
-    "section": "india",
-    "headline": "India's PDS Needs Diversification with Millets and Pulses: NITI Aayog-WFP Report",
-    "url": "https://www.thehindubusinessline.com/economy/agri-business/india-needs-to-diversify-pds-food-basket-with-millets-and-pulses-niti-aayog-wfp-report/article71783117.ece"
-  },
-  {
-    "date": "2026-12-06",
-    "section": "ai",
-    "headline": "Nvidia CEO Claims Ignorance 260 Times in Congressional Testimony",
-    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
-  },
-  {
-    "date": "2026-12-06",
-    "section": "ai",
-    "headline": "Madhuri Dixit's Son Ryan Nene's AI Startup Interlatent Backed by Y Combinator",
-    "url": "https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/"
-  },
-  {
-    "date": "2026-12-06",
-    "section": "markets",
-    "headline": "Revised Tax Rules Aim to Ease Investor Concerns in India",
-    "url": "https://inc42.com/buzz/after-tiger-global-ruling-can-new-tax-treaty-rules-ease-investor-concerns/"
-  },
-  {
-    "date": "2026-12-06",
-    "section": "markets",
-    "headline": "Bitcoin Plunges Below $42,000 Amid AI Encryption Fears",
-    "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-tumbles-below-42000-on-ai-driven-encryption-fears/articleshow/136493011.cms"
-  },
-  {
-    "date": "2026-12-06",
-    "section": "science",
-    "headline": "40,000-Year-Old Miniature Bird Sculptures Discovered in German Cave",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm"
-  },
-  {
-    "date": "2026-12-06",
-    "section": "sports",
-    "headline": "Sixers Win Title in Dramatic Final Over Scorchers",
-    "url": "https://www.cricinfo.com/ci/content/story/1565754.html?ex_cid=OTC-RSS"
-  },
-  {
-    "date": "2026-12-06",
-    "section": "sports",
-    "headline": "Manchester United Secure First Win Under Pochettino Against Coventry",
-    "url": "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "date": "2026-12-06",
-    "section": "sports",
-    "headline": "Brentford's Thiago Denies Man City Victory with Late Equaliser",
-    "url": "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo?at_medium=RSS&at_campaign=rss"
-  },
-  {
     "date": "2026-12-07",
     "section": "world",
     "headline": "Zelensky warns UK Russia 'hates you' and targets financial system",
@@ -1984,5 +1906,101 @@
     "section": "sports",
     "headline": "New Zealand in control after Ravindra's four-wicket haul",
     "url": "https://www.cricinfo.com/ci/content/story/1568415.html?ex_cid=OTC-RSS"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "world",
+    "headline": "Ukraine strikes Russia with domestic missiles",
+    "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "world",
+    "headline": "Hezbollah commander killed in Israeli strike; funeral held in Beirut",
+    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "world",
+    "headline": "Singapore charges Megaspeed in Nvidia chip smuggling scandal",
+    "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "world",
+    "headline": "Trump says 'chance to free Cuba' amid military buildup",
+    "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "india",
+    "headline": "AI-driven cyberattacks target Indian banks; Axis, Saraswat report threats",
+    "url": "https://indianexpress.com/article/india/ai-driven-cyberattacks-hit-indian-banks-axis-bank-saraswat-co-operative-report-fresh-threats-11023513/"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "india",
+    "headline": "Sheikh Hasina reaches Bangladesh border; PM calls all-party meet",
+    "url": "https://indianexpress.com/article/india/sheikh-hasina-bangladesh-return-news-live-updates-awami-league-security-11023416/"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "ai",
+    "headline": "Trump warns chip export bill could lead to WWIII, attack on Taiwan",
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "ai",
+    "headline": "Asia-Pacific ends 2026 on high cyber alert amid AI-driven attacks",
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "ai",
+    "headline": "India views AI firms as service providers, not intermediaries: Minister",
+    "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "business",
+    "headline": "Axis Bank, Saraswat Bank hit by cyber incidents; digital services restricted",
+    "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "markets",
+    "headline": "India's IPO market hits record Rs 1.97 lakh cr in 2026",
+    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "markets",
+    "headline": "Anjali Labtech shares soar 50% on market debut",
+    "url": "https://www.thehindubusinessline.com/markets/anjali-labtech-share-price-anjali-labtech-ipo-listing-live-updates-dec-28/article71852762.ece"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "science",
+    "headline": "Human skin inspires new waterproof, fire-retardant coating",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "science",
+    "headline": "AI accelerates quantum computing threat to encryption in 2027",
+    "url": "https://www.newscientist.com/article/2605808-ai-vs-encryption-will-our-data-be-safe-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "sports",
+    "headline": "India survives sixer shower to whitewash Sri Lanka",
+    "url": "https://www.cricinfo.com/ci/content/story/1568570.html?ex_cid=OTC-RSS"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "sports",
+    "headline": "Rashford stunner helps Man Utd beat Forest",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss"
   }
 ]

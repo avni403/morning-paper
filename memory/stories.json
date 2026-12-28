@@ -1,10 +1,10 @@
 {
-  "edition": 28,
+  "edition": 29,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
-      "summary": "President Trump will sign new US restrictions on AI chip exports to China. He also indicated a decision on potential military action against Cuba is forthcoming.",
-      "last_update": "2026-12-26",
+      "summary": "President Trump has issued a strong warning against new chip export controls, suggesting they could provoke World War III and an inevitable attack on Taiwan by China.",
+      "last_update": "2026-12-28",
       "first_seen": "2026-11-30"
     },
     "s_pakistan-deploys-troops-to-saudi-arabia-": {
@@ -57,8 +57,8 @@
     },
     "s_israel-clears-stabilisation-force-to-ent": {
       "name": "Israel clears 'stabilisation' force to enter Gaza",
-      "summary": "Hezbollah's chief of staff was killed in an Israeli strike near Beirut, escalating tensions amid a fragile truce.",
-      "last_update": "2026-12-27",
+      "summary": "The funeral for a top Hezbollah commander killed in an Israeli strike was held in Beirut, with Hezbollah vowing continued action and warning of regional escalation.",
+      "last_update": "2026-12-28",
       "first_seen": "2026-11-30"
     },
     "s_rupee-logs-best-month-in-eight-years-on-": {
@@ -69,8 +69,8 @@
     },
     "s_russia-strikes-key-ukrainian-bridge": {
       "name": "Russia strikes key Ukrainian bridge",
-      "summary": "Ukraine's president warns of impending Russian strikes as ceasefires continue, following renewed attacks after the Christmas truce.",
-      "last_update": "2026-12-27",
+      "summary": "Ukraine has successfully struck a target in Russia using its own domestically produced missiles, marking a significant development in its military capabilities.",
+      "last_update": "2026-12-28",
       "first_seen": "2026-12-01"
     },
     "s_sanders-declares-ai-a-national-emergency": {
@@ -222,8 +222,26 @@
       "summary": "India's Enterprise AI market is set for significant growth, driven by business adoption, though investment and conversion rates remain key challenges.",
       "last_update": "2026-12-27",
       "first_seen": "2026-12-27"
+    },
+    "s_ai-driven-cyberattacks-hit-indian-banks": {
+      "name": "AI-driven cyberattacks hit Indian banks",
+      "summary": "Axis Bank and Saraswat Co-operative Bank have reported cybersecurity incidents, highlighting concerns over AI-driven attacks targeting India's financial infrastructure.",
+      "last_update": "2026-12-28",
+      "first_seen": "2026-12-28"
+    },
+    "s_sheikh-hasina-arrives-at-bangladesh-bord": {
+      "name": "Sheikh Hasina arrives at Bangladesh border, faces arrest",
+      "summary": "Ousted Bangladeshi PM Sheikh Hasina has arrived at the India-Bangladesh border, facing a death sentence if she returns, while PM Tarique Rahman has called an all-party meeting amidst political tension.",
+      "last_update": "2026-12-28",
+      "first_seen": "2026-12-28"
+    },
+    "s_axis-bank-hit-by-cybersecurity-incident": {
+      "name": "Axis Bank hit by cybersecurity incident",
+      "summary": "Axis Bank and Saraswat Co-operative Bank have reported cyber incidents, leading to restrictions on digital services, amidst a wave of attacks on Indian banks and fintech systems.",
+      "last_update": "2026-12-28",
+      "first_seen": "2026-12-28"
     }
   },
-  "last_built": "2026-12-27",
+  "last_built": "2026-12-28",
   "last_weekly": "2026-12-27"
 }
