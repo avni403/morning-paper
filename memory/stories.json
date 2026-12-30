@@ -1,34 +1,34 @@
 {
-  "edition": 30,
+  "edition": 31,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
-      "summary": "Trump warns of further US action against Cuba. UN declares strikes violate international law. Cuba severs diplomatic ties with US.",
-      "last_update": "2026-12-29",
+      "summary": "President Trump claims ongoing high-level talks with Cuba regarding terms, while Cuba denies any negotiations and refutes claims of developing offensive weapons.",
+      "last_update": "2026-12-30",
       "first_seen": "2026-11-30"
     },
     "s_pakistan-deploys-troops-to-saudi-arabia-": {
       "name": "Pakistan deploys troops to Saudi Arabia amid Houthi attacks",
-      "summary": "A suicide bombing at a funeral in Pakistan has killed at least 21 people amid rising militant violence.",
-      "last_update": "2026-12-25",
+      "summary": "Sudan faces a severe humanitarian crisis with 33.7 million needing aid, widespread displacement, and a significant increase in food insecurity and drone attacks.",
+      "last_update": "2026-12-30",
       "first_seen": "2026-11-30"
     },
     "s_iran-s-double-tap-ship-attacks-aim-to-de": {
       "name": "Iran's 'double-tap' ship attacks aim to deter Strait of Hormuz transit",
-      "summary": "Iran's Foreign Minister calls US a threat to global peace after Cuba attacks. Trump claims control of Strait of Hormuz.",
-      "last_update": "2026-12-29",
+      "summary": "Houthis claimed attacks on Saudi energy sites and airports, warning Red Sea ports to evacuate. The Saudi-led coalition reported destroying Houthi facilities.",
+      "last_update": "2026-12-30",
       "first_seen": "2026-11-30"
     },
     "s_nvidia-ceo-jensen-huang-to-testify-befor": {
       "name": "Nvidia CEO Jensen Huang to testify before Congress this week",
-      "summary": "Commerce Secretary Lutnick proposed a rule to 'brick' export-restricted chips if they enter China, aiming to combat smuggling and increase company responsibility.",
-      "last_update": "2026-12-18",
+      "summary": "Nvidia continues aggressive AI startup investments, participating in 139 deals in 2026, despite scrutiny over its CEO's alleged ties to a Chinese spy.",
+      "last_update": "2026-12-30",
       "first_seen": "2026-11-30"
     },
     "s_ai-stocks-plunge-with-coreweave-down-69-": {
       "name": "AI stocks plunge, with CoreWeave down 69.2%",
-      "summary": "Tech stocks, especially AI-focused ones, face pressure in 2026 due to high spending and uncertain returns.",
-      "last_update": "2026-12-20",
+      "summary": "Meta's Chief AI Officer, Alexandr Wang, made private remarks suggesting AI could displace workers and lead to wealth redistribution, contrasting with public company statements.",
+      "last_update": "2026-12-30",
       "first_seen": "2026-11-30"
     },
     "s_fide-world-championship-2026-game-6-deta": {
@@ -69,8 +69,8 @@
     },
     "s_nvidia-s-secret-deal-with-beijing-regula": {
       "name": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "summary": "Megaspeed charged in Singapore for illegal transfer of Nvidia chips worth $162 million. Charges stem from alleged conspiracy with Aperia and Superphi.",
-      "last_update": "2026-12-29",
+      "summary": "Google disclosed a cyberattack where hackers stole code from two AI models, Gemini 4 Hydrogen and Carbon. No customer data was compromised.",
+      "last_update": "2026-12-30",
       "first_seen": "2026-12-08"
     },
     "s_far-right-afd-wins-power-in-german-state": {
@@ -230,6 +230,6 @@
       "first_seen": "2026-12-28"
     }
   },
-  "last_built": "2026-12-29",
+  "last_built": "2026-12-30",
   "last_weekly": "2026-12-27"
 }

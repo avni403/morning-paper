@@ -1,101 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "section": "world",
-    "headline": "Nvidia lawyer told Congress of 'non-public' China deal terms",
-    "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "date": "2026-12-08",
-    "section": "world",
-    "headline": "Pentagon drafts plan to halt Ukraine aid, pull troops if US government shuts down",
-    "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "date": "2026-12-08",
-    "section": "world",
-    "headline": "Australian arrested for allegedly collecting intelligence for China",
-    "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html"
-  },
-  {
-    "date": "2026-12-08",
-    "section": "world",
-    "headline": "Afghanistan reports three soldiers killed in Pakistani air strike",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss"
-  },
-  {
-    "date": "2026-12-08",
-    "section": "india",
-    "headline": "L&T Energy, Torrent Power to develop green hydrogen projects in India",
-    "url": "https://www.thehindubusinessline.com/companies/lt-torrent-power-join-hands-to-develop-green-hydrogen-ammonia-projects-in-india/article71790784.ece"
-  },
-  {
-    "date": "2026-12-08",
-    "section": "india",
-    "headline": "US tariffs on India could impact electronics sector reliant on China",
-    "url": "https://inc42.com/features/indias-electronics-industry-caught-between-us-tariffs-china-link/"
-  },
-  {
-    "date": "2026-12-08",
-    "section": "india",
-    "headline": "13 firms apply for India's DPDP consent manager roles amid uncertainty",
-    "url": "https://www.thehindubusinessline.com/news/13-firms-apply-to-be-consent-managers-under-dpdp-act-amid-uncertainty-over-business-model-interoperability/article71790852.ece"
-  },
-  {
-    "date": "2026-12-08",
-    "section": "ai",
-    "headline": "Nvidia's China deal allegedly helped Chinese AI labs access restricted tech",
-    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
-  },
-  {
-    "date": "2026-12-08",
-    "section": "ai",
-    "headline": "OpenAI, Nvidia, Microsoft launch initiative to connect AI agents",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
-  },
-  {
-    "date": "2026-12-08",
-    "section": "ai",
-    "headline": "Experts suggest planning for potential AI suffering",
-    "url": "https://www.nature.com/articles/d41586-026-04006-x"
-  },
-  {
-    "date": "2026-12-08",
-    "section": "business",
-    "headline": "Sachin Bansal's Navi raises $100 million in Series B funding",
-    "url": "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/"
-  },
-  {
-    "date": "2026-12-08",
-    "section": "markets",
-    "headline": "Fibe IPO to open December 10, seeking ₹1,418.81 crore",
-    "url": "https://www.livemint.com/market/stock-market-news/fibe-ipo-opens-on-december-10-price-band-issue-size-key-dates-and-5-things-investors-should-know-about-mainboard-ipo-11796725934624.html"
-  },
-  {
-    "date": "2026-12-08",
-    "section": "markets",
-    "headline": "Indian bonds rally as oil prices fall and US Treasuries dip",
-    "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-rally-alongside-treasuries-as-oil-slips/articleshow/136550128.cms"
-  },
-  {
-    "date": "2026-12-08",
-    "section": "science",
-    "headline": "Nasa releases first images from new Nancy Grace Roman Space Telescope",
-    "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "date": "2026-12-08",
-    "section": "science",
-    "headline": "Reef-building corals face accelerating extinction risk",
-    "url": "https://www.nature.com/articles/d41586-026-03618-7"
-  },
-  {
-    "date": "2026-12-08",
-    "section": "sports",
-    "headline": "Australia's cricket team faces New Zealand with historical disadvantage",
-    "url": "https://www.cricinfo.com/ci/content/story/1566048.html?ex_cid=OTC-RSS"
-  },
-  {
     "date": "2026-12-09",
     "section": "world",
     "headline": "Saudi Arabia Reports Houthi Missile Attack on Kingdom Tower",
@@ -2002,5 +1906,101 @@
     "section": "sports",
     "headline": "Bedingham century puts South Africa in command of Centurion Test",
     "url": "https://www.cricinfo.com/ci/content/story/1568645.html?ex_cid=OTC-RSS"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "ai",
+    "headline": "Google reports cyberattack, hackers steal code from AI models",
+    "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "world",
+    "headline": "Sudan faces world's largest humanitarian crisis with 33.7 million needing aid",
+    "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "world",
+    "headline": "US President Trump claims daily talks with Cuban leaders, Rubio dispatched",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "world",
+    "headline": "North Korea stole record $7 billion in cryptocurrency in 2026, Seoul agency reports",
+    "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "world",
+    "headline": "Yemen's Houthis claim Saudi attacks, warn Red Sea ports to evacuate",
+    "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "india",
+    "headline": "India's defence startups focus on interconnected AI ecosystem",
+    "url": "https://inc42.com/features/indias-defence-ai-and-the-missing-link/"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "india",
+    "headline": "The Indian Express reports data breach exposing emails and phone numbers",
+    "url": "https://inc42.com/buzz/data-breach-at-indian-express-exposes-email-ids-phone-numbers/"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "india",
+    "headline": "Telangana extends EV road tax and registration fee exemption for one year",
+    "url": "https://inc42.com/buzz/telangana-extends-ev-road-tax-exemption-by-a-year/"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "ai",
+    "headline": "Meta's Chief AI Officer privately suggested AI could displace workers",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "ai",
+    "headline": "Nvidia's extensive AI startup investments continue despite CEO scandal",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "business",
+    "headline": "Jio Allianz receives IRDAI approval for general insurance operations in India",
+    "url": "https://inc42.com/buzz/jio-allianz-gets-irdai-nod-to-enter-indias-general-insurance-market/"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "business",
+    "headline": "Ashok Leyland completes merger of Hinduja Leyland Finance with NDL Ventures",
+    "url": "https://www.thehindubusinessline.com/companies/ashok-leyland-completes-merger-of-hinduja-leyland-finance-with-ndl-ventures/article71871406.ece"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "markets",
+    "headline": "MoveInSync files for IPO, aims to raise ₹320 Cr",
+    "url": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "markets",
+    "headline": "Axis Direct identifies 9 stocks for potential 2027 market rally with up to 54% upside",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/want-to-ride-the-2027-market-rally-axis-direct-names-9-stocks-with-up-to-54-upside/slideshow/137159876.cms"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "science",
+    "headline": "Zombie fungus can keep dead ants clinging to plants for 10 months",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "science",
+    "headline": "Earthquake faults found to slip along curved paths, confirmed by video",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm"
   }
 ]
