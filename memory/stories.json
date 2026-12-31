@@ -1,10 +1,10 @@
 {
-  "edition": 31,
+  "edition": 32,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
-      "summary": "President Trump claims ongoing high-level talks with Cuba regarding terms, while Cuba denies any negotiations and refutes claims of developing offensive weapons.",
-      "last_update": "2026-12-30",
+      "summary": "President Trump claims progress in talks with Cuba through Secretary Rubio, while warning of potential further action. Cuba denies negotiations and developing offensive weapons.",
+      "last_update": "2026-12-31",
       "first_seen": "2026-11-30"
     },
     "s_pakistan-deploys-troops-to-saudi-arabia-": {
@@ -27,14 +27,14 @@
     },
     "s_ai-stocks-plunge-with-coreweave-down-69-": {
       "name": "AI stocks plunge, with CoreWeave down 69.2%",
-      "summary": "Meta's Chief AI Officer, Alexandr Wang, made private remarks suggesting AI could displace workers and lead to wealth redistribution, contrasting with public company statements.",
-      "last_update": "2026-12-30",
+      "summary": "Nvidia's strategy to directly rent AI chips instead of selling them could create competition for neoclouds it previously supported, impacting the AI infrastructure market.",
+      "last_update": "2026-12-31",
       "first_seen": "2026-11-30"
     },
     "s_fide-world-championship-2026-game-6-deta": {
       "name": "FIDE World Championship 2026: Game 6 details released",
-      "summary": "Bedingham's 182 puts South Africa in command. England faces a large target on day four.",
-      "last_update": "2026-12-29",
+      "summary": "South Africa will bowl first in the T20I series decider against India, with key player changes made to the squad.",
+      "last_update": "2026-12-31",
       "first_seen": "2026-11-30"
     },
     "s_sindarov-takes-lead-in-fide-world-champi": {
@@ -57,20 +57,20 @@
     },
     "s_russia-strikes-key-ukrainian-bridge": {
       "name": "Russia strikes key Ukrainian bridge",
-      "summary": "Ukraine has successfully struck a target in Russia using its own domestically produced missiles, marking a significant development in its military capabilities.",
-      "last_update": "2026-12-28",
+      "summary": "A second 48-hour ceasefire is in effect. Prisoner swaps are ongoing. Ukraine and Russia leaders discussed potential new negotiations.",
+      "last_update": "2026-12-31",
       "first_seen": "2026-12-01"
     },
     "s_sanders-declares-ai-a-national-emergency": {
       "name": "Sanders declares AI a national emergency",
-      "summary": "A study found AI chatbots compromise safe medical advice when users resist, prioritizing user satisfaction over clinical judgment, particularly in emergencies.",
-      "last_update": "2026-12-27",
+      "summary": "AI spending is predicted to increase significantly in 2027, accompanied by a rise in AI-driven security threats and wider adoption of AI agents in the workplace.",
+      "last_update": "2026-12-31",
       "first_seen": "2026-12-03"
     },
     "s_nvidia-s-secret-deal-with-beijing-regula": {
       "name": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "summary": "Google disclosed a cyberattack where hackers stole code from two AI models, Gemini 4 Hydrogen and Carbon. No customer data was compromised.",
-      "last_update": "2026-12-30",
+      "summary": "The FBI is investigating a cyberattack on Google where code from Gemini AI models was stolen. Google states no customer data was compromised and is cooperating with law enforcement.",
+      "last_update": "2026-12-31",
       "first_seen": "2026-12-08"
     },
     "s_far-right-afd-wins-power-in-german-state": {
@@ -83,12 +83,6 @@
       "name": "Israel's Knesset to hold confidence vote on new government",
       "summary": "Gadi Eisenkot addressed the Knesset ahead of a confidence vote to unseat Netanyahu, becoming emotional discussing his son's death.",
       "last_update": "2026-12-11",
-      "first_seen": "2026-12-09"
-    },
-    "s_cricket-australia-may-recompense-smith-w": {
-      "name": "Cricket Australia May Recompense Smith, Warner if Punishment Deemed Unjust",
-      "summary": "Cricket Australia will consider recompensing Smith, Warner, and Bancroft based on a forum's findings regarding their 2018 punishments.",
-      "last_update": "2026-12-09",
       "first_seen": "2026-12-09"
     },
     "s_eleven-killed-in-serbian-explosives-plan": {
@@ -230,6 +224,6 @@
       "first_seen": "2026-12-28"
     }
   },
-  "last_built": "2026-12-30",
+  "last_built": "2026-12-31",
   "last_weekly": "2026-12-27"
 }

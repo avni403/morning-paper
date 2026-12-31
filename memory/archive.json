@@ -1,83 +1,5 @@
 [
   {
-    "date": "2026-12-09",
-    "section": "world",
-    "headline": "Saudi Arabia Reports Houthi Missile Attack on Kingdom Tower",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss"
-  },
-  {
-    "date": "2026-12-09",
-    "section": "world",
-    "headline": "Far-Right AfD Leader Becomes First Since WWII to Lead German State",
-    "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "date": "2026-12-09",
-    "section": "world",
-    "headline": "Israel's Knesset to Hold Confidence Vote on New Eisenkot Government",
-    "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss"
-  },
-  {
-    "date": "2026-12-09",
-    "section": "ai",
-    "headline": "Executive Charged with Diverting Billions in Nvidia Chips to China",
-    "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "date": "2026-12-09",
-    "section": "ai",
-    "headline": "Microsoft Warns of AI Risks, Calls for Urgent Global Action",
-    "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "date": "2026-12-09",
-    "section": "business",
-    "headline": "Indian Startups Monetize AI Prowess for Enterprise Solutions",
-    "url": "https://inc42.com/features/indian-startups-chasing-enterprise-ai-gold/"
-  },
-  {
-    "date": "2026-12-09",
-    "section": "business",
-    "headline": "Carlsberg Values India Unit at $2.7 Billion for Upcoming IPO",
-    "url": "https://www.thehindubusinessline.com/markets/carlsberg-is-said-to-value-india-unit-at-27-billion-for-ipo/article71794723.ece"
-  },
-  {
-    "date": "2026-12-09",
-    "section": "markets",
-    "headline": "US Fed Expected to Raise Interest Rates by 25 Basis Points",
-    "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-december-2026-heres-date-time-expectations-where-to-watch-upcoming-kevin-warshs-policy-announcement-11796741960475.html"
-  },
-  {
-    "date": "2026-12-09",
-    "section": "science",
-    "headline": "Scientists Reveal Colossal Water Use by AI Data Centers",
-    "url": "https://www.nature.com/articles/d41586-026-04017-8"
-  },
-  {
-    "date": "2026-12-09",
-    "section": "science",
-    "headline": "Scientists Discover Body's Natural 'Off Switch' for Inflammation",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm"
-  },
-  {
-    "date": "2026-12-09",
-    "section": "sports",
-    "headline": "Sindarov Wins Game 12 on Birthday, Leads World Championship Match",
-    "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-12"
-  },
-  {
-    "date": "2026-12-09",
-    "section": "sports",
-    "headline": "South Africa Fields Six Debutants, Bowls to India in Gqeberha",
-    "url": "https://www.cricinfo.com/ci/content/story/1566203.html?ex_cid=OTC-RSS"
-  },
-  {
-    "date": "2026-12-09",
-    "section": "sports",
-    "headline": "Cricket Australia May Recompense Smith, Warner if Punishment Deemed Unjust",
-    "url": "https://www.cricinfo.com/ci/content/story/1566182.html?ex_cid=OTC-RSS"
-  },
-  {
     "date": "2026-12-10",
     "section": "ai",
     "headline": "Nvidia CEO's pay cut to $1 amid China spy scandal probes",
@@ -2002,5 +1924,89 @@
     "section": "science",
     "headline": "Earthquake faults found to slip along curved paths, confirmed by video",
     "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm"
+  },
+  {
+    "date": "2026-12-31",
+    "section": "world",
+    "headline": "Ukraine and Russia begin second 48-hour ceasefire; prisoner swap underway",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "date": "2026-12-31",
+    "section": "world",
+    "headline": "Cuban president defiant after US strikes; international criticism mounts",
+    "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "date": "2026-12-31",
+    "section": "world",
+    "headline": "Cuba vows defiance as US embassy advises citizens to consider leaving",
+    "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+  },
+  {
+    "date": "2026-12-31",
+    "section": "world",
+    "headline": "Trump claims 'extremely good talks' with Cuba via Secretary Rubio",
+    "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks"
+  },
+  {
+    "date": "2026-12-31",
+    "section": "ai",
+    "headline": "AI spending to surge in 2027 amid rising security threats, experts predict",
+    "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss"
+  },
+  {
+    "date": "2026-12-31",
+    "section": "ai",
+    "headline": "FBI investigates Google's Gemini AI code breach",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+  },
+  {
+    "date": "2026-12-31",
+    "section": "ai",
+    "headline": "Nvidia's support for AI companies faces uncertainty amid direct chip rental plans",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+  },
+  {
+    "date": "2026-12-31",
+    "section": "markets",
+    "headline": "Bengaluru leads India's startup funding in 2026; Mumbai tops IPOs",
+    "url": "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/"
+  },
+  {
+    "date": "2026-12-31",
+    "section": "markets",
+    "headline": "Fintech and AI attracted nearly 40% of India's startup funding in 2026",
+    "url": "https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/"
+  },
+  {
+    "date": "2026-12-31",
+    "section": "science",
+    "headline": "Life on Mars may exist millimeters below surface, drawing on atmospheric water",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
+  },
+  {
+    "date": "2026-12-31",
+    "section": "science",
+    "headline": "Discarded strawberry leaves show potential for fighting Parkinson's disease",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm"
+  },
+  {
+    "date": "2026-12-31",
+    "section": "sports",
+    "headline": "South Africa defeats India in decider, securing series victory",
+    "url": "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS"
+  },
+  {
+    "date": "2026-12-31",
+    "section": "sports",
+    "headline": "South Africa bowls first in T20I series decider against India",
+    "url": "https://www.cricinfo.com/ci/content/story/1568883.html?ex_cid=OTC-RSS"
+  },
+  {
+    "date": "2026-12-31",
+    "section": "sports",
+    "headline": "Liverpool beats 10-man Aston Villa 5-2 in Premier League clash",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss"
   }
 ]
