@@ -1,5 +1,5 @@
 {
-  "edition": 32,
+  "edition": 33,
   "stories": {
     "s_lawmakers-to-question-nvidia-ceo-on-info": {
       "name": "Lawmakers to question Nvidia CEO on information shared with alleged spy",
@@ -15,8 +15,8 @@
     },
     "s_iran-s-double-tap-ship-attacks-aim-to-de": {
       "name": "Iran's 'double-tap' ship attacks aim to deter Strait of Hormuz transit",
-      "summary": "Houthis claimed attacks on Saudi energy sites and airports, warning Red Sea ports to evacuate. The Saudi-led coalition reported destroying Houthi facilities.",
-      "last_update": "2026-12-30",
+      "summary": "Iran's Foreign Minister states the nation is ready for war amid reports of potential US strikes.",
+      "last_update": "2027-01-01",
       "first_seen": "2026-11-30"
     },
     "s_nvidia-ceo-jensen-huang-to-testify-befor": {
@@ -33,8 +33,8 @@
     },
     "s_fide-world-championship-2026-game-6-deta": {
       "name": "FIDE World Championship 2026: Game 6 details released",
-      "summary": "South Africa will bowl first in the T20I series decider against India, with key player changes made to the squad.",
-      "last_update": "2026-12-31",
+      "summary": "South Africa won the T20I series decider against India after restricting them to 134 runs.",
+      "last_update": "2027-01-01",
       "first_seen": "2026-11-30"
     },
     "s_sindarov-takes-lead-in-fide-world-champi": {
@@ -51,20 +51,20 @@
     },
     "s_rupee-logs-best-month-in-eight-years-on-": {
       "name": "Rupee logs best month in eight years on foreign inflows",
-      "summary": "Indian new-age tech stocks mostly declined, with PRISM and Fibe bucking the trend, while IPO filings and subsidiary plans marked key company news.",
-      "last_update": "2026-12-27",
+      "summary": "The Indian rupee depreciated as oil prices surged due to reports of potential US strikes on Iran.",
+      "last_update": "2027-01-01",
       "first_seen": "2026-11-30"
     },
     "s_russia-strikes-key-ukrainian-bridge": {
       "name": "Russia strikes key Ukrainian bridge",
-      "summary": "A second 48-hour ceasefire is in effect. Prisoner swaps are ongoing. Ukraine and Russia leaders discussed potential new negotiations.",
-      "last_update": "2026-12-31",
+      "summary": "President Zelenskyy urged Ukrainians to remain strong in his New Year's address amidst the ongoing conflict.",
+      "last_update": "2027-01-01",
       "first_seen": "2026-12-01"
     },
     "s_sanders-declares-ai-a-national-emergency": {
       "name": "Sanders declares AI a national emergency",
-      "summary": "AI spending is predicted to increase significantly in 2027, accompanied by a rise in AI-driven security threats and wider adoption of AI agents in the workplace.",
-      "last_update": "2026-12-31",
+      "summary": "Tesla showcases humanoid robots as concerns grow over AI-related job losses.",
+      "last_update": "2027-01-01",
       "first_seen": "2026-12-03"
     },
     "s_nvidia-s-secret-deal-with-beijing-regula": {
@@ -105,8 +105,8 @@
     },
     "s_is-mathematics-solved-how-ai-took-over-a": {
       "name": "Is mathematics solved? How AI took over a field in four years",
-      "summary": "An AI model has generated a proof for the generalized Riemann hypothesis, but its complexity prevents human understanding, signaling a new phase in AI-driven math.",
-      "last_update": "2026-12-27",
+      "summary": "An anonymous researcher claims to have partially solved the Langlands programme using AI, with verification ongoing.",
+      "last_update": "2027-01-01",
       "first_seen": "2026-12-15"
     },
     "s_india-says-sailors-missing-after-attack-": {
@@ -207,8 +207,8 @@
     },
     "s_ai-driven-cyberattacks-hit-indian-banks": {
       "name": "AI-driven cyberattacks hit Indian banks",
-      "summary": "Axis Bank and Saraswat Co-operative Bank have reported cybersecurity incidents, highlighting concerns over AI-driven attacks targeting India's financial infrastructure.",
-      "last_update": "2026-12-28",
+      "summary": "The RBI is strengthening cybersecurity measures for Indian banks, including simulated attacks and advisories, to combat rising threats.",
+      "last_update": "2027-01-01",
       "first_seen": "2026-12-28"
     },
     "s_sheikh-hasina-arrives-at-bangladesh-bord": {
@@ -222,8 +222,32 @@
       "summary": "Axis Bank and Saraswat Co-operative Bank have reported cyber incidents, leading to restrictions on digital services, amidst a wave of attacks on Indian banks and fintech systems.",
       "last_update": "2026-12-28",
       "first_seen": "2026-12-28"
+    },
+    "s_the-ai-graveyard-a-running-list-of-proje": {
+      "name": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "Numerous AI startups are shutting down or failing to meet expectations, contributing to a growing 'AI graveyard'.",
+      "last_update": "2027-01-01",
+      "first_seen": "2027-01-01"
+    },
+    "s_meta-s-new-ai-data-center-in-louisiana": {
+      "name": "Meta's new AI data center in Louisiana",
+      "summary": "Tech companies are becoming major energy consumers and producers due to the AI data center boom, influencing energy infrastructure development.",
+      "last_update": "2027-01-01",
+      "first_seen": "2027-01-01"
+    },
+    "s_nearly-190-new-unicorns-were-minted-in-2": {
+      "name": "Nearly 190 new unicorns were minted in 2026",
+      "summary": "Nearly 190 US startups became unicorns in 2026, largely driven by AI, across diverse sectors including tech, space, and biotech.",
+      "last_update": "2027-01-01",
+      "first_seen": "2027-01-01"
+    },
+    "s_us-stock-markets-prediction-will-dow-jon": {
+      "name": "US stock markets prediction: Will Dow Jones, S&P 500, Nasdaq face more selling in 2027?",
+      "summary": "US stock markets are expected to start 2027 with volatility due to rising oil prices, Treasury yields, and potential Fed rate hikes.",
+      "last_update": "2027-01-01",
+      "first_seen": "2027-01-01"
     }
   },
-  "last_built": "2026-12-31",
+  "last_built": "2027-01-01",
   "last_weekly": "2026-12-27"
 }

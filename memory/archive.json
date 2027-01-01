@@ -1,83 +1,5 @@
 [
   {
-    "date": "2026-12-10",
-    "section": "ai",
-    "headline": "Nvidia CEO's pay cut to $1 amid China spy scandal probes",
-    "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "date": "2026-12-10",
-    "section": "world",
-    "headline": "Eight areas in South Sudan risk famine in 2027, warns hunger monitor",
-    "url": "https://www.aljazeera.com/news/2026/12/10/several-areas-of-south-sudan-face-risk-of-famine-in-2027-hunger-monitor?traffic_source=rss"
-  },
-  {
-    "date": "2026-12-10",
-    "section": "world",
-    "headline": "UK minister calls weaponisation of hunger in Sudan an 'affront to humanity'",
-    "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
-  },
-  {
-    "date": "2026-12-10",
-    "section": "world",
-    "headline": "Putin warns Europe of wider war risks at annual news conference",
-    "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
-  },
-  {
-    "date": "2026-12-10",
-    "section": "world",
-    "headline": "Far-right AfD's regional win rattles Europe, ending post-WWII political norm",
-    "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html"
-  },
-  {
-    "date": "2026-12-10",
-    "section": "india",
-    "headline": "Modi begins four-nation tour, focusing on India-EU FTA and Canada CEPA",
-    "url": "https://www.thehindubusinessline.com/economy/modi-begins-four-nation-tour-india-eu-fta-signing-canada-cepa-push-g20-in-miami-on-agenda/article71798995.ece"
-  },
-  {
-    "date": "2026-12-10",
-    "section": "ai",
-    "headline": "Nvidia warns of material fines for export compliance issues",
-    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
-  },
-  {
-    "date": "2026-12-10",
-    "section": "ai",
-    "headline": "Nvidia CEO Jensen Huang's salary reduced to $1",
-    "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
-  },
-  {
-    "date": "2026-12-10",
-    "section": "business",
-    "headline": "Foxconn explores AI server manufacturing in India",
-    "url": "https://inc42.com/buzz/foxconn-eyes-entering-indian-ai-server-manufacturing-market/"
-  },
-  {
-    "date": "2026-12-10",
-    "section": "science",
-    "headline": "AI models contribute to partial solutions for Yang-Mills Millennium Problem",
-    "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
-  },
-  {
-    "date": "2026-12-10",
-    "section": "science",
-    "headline": "2027 projected to be hottest year on record by wide margin",
-    "url": "https://www.newscientist.com/article/2601595-2027-will-be-the-hottest-year-on-record-by-a-wide-margin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
-  },
-  {
-    "date": "2026-12-10",
-    "section": "sports",
-    "headline": "Bairstow set for maiden BBL stint as Ashes antagonist",
-    "url": "https://www.cricinfo.com/ci/content/story/1566436.html?ex_cid=OTC-RSS"
-  },
-  {
-    "date": "2026-12-10",
-    "section": "sports",
-    "headline": "Nicholls and Conway lead New Zealand's fightback in Test match",
-    "url": "https://www.cricinfo.com/ci/content/story/1566309.html?ex_cid=OTC-RSS"
-  },
-  {
     "date": "2026-12-11",
     "section": "world",
     "headline": "Nvidia CEO's pay cut to $1 amid China spy scandal and potential fines",
@@ -2008,5 +1930,101 @@
     "section": "sports",
     "headline": "Liverpool beats 10-man Aston Villa 5-2 in Premier League clash",
     "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "date": "2027-01-01",
+    "section": "world",
+    "headline": "Iran warns of readiness for war as US reportedly considers new strikes",
+    "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "date": "2027-01-01",
+    "section": "world",
+    "headline": "Iran's Foreign Minister says nation 'Ready for War,' as Trump considers renewed strikes",
+    "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
+  },
+  {
+    "date": "2027-01-01",
+    "section": "world",
+    "headline": "Russia-Ukraine ceasefire holds despite reported violations; hundreds of prisoners exchanged",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "date": "2027-01-01",
+    "section": "world",
+    "headline": "Zelenskyy urges Ukrainians to remain strong in New Year's address",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss"
+  },
+  {
+    "date": "2027-01-01",
+    "section": "india",
+    "headline": "Co-op banks advised to suspend digital services amid rising cyberattacks",
+    "url": "https://www.thehindubusinessline.com/money-and-banking/cyber-attacks-co-op-banks-advised-to-suspend-digital-banking-services-pending-security-review/article71879219.ece"
+  },
+  {
+    "date": "2027-01-01",
+    "section": "india",
+    "headline": "RBI enhances cybersecurity measures for Indian banks",
+    "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-ramps-up-cybersecurity-measures-to-shield-indian-banks/article71879269.ece"
+  },
+  {
+    "date": "2027-01-01",
+    "section": "ai",
+    "headline": "Tesla showcases humanoid robots amid AI job loss concerns",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss"
+  },
+  {
+    "date": "2027-01-01",
+    "section": "ai",
+    "headline": "AI graveyard grows with startups shutting down or pivoting",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+  },
+  {
+    "date": "2027-01-01",
+    "section": "ai",
+    "headline": "Tech giants become energy power brokers amid AI data center boom",
+    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+  },
+  {
+    "date": "2027-01-01",
+    "section": "business",
+    "headline": "Nearly 190 US startups achieved unicorn status in 2026, many AI-linked",
+    "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+  },
+  {
+    "date": "2027-01-01",
+    "section": "business",
+    "headline": "India's startup funding hits four-year high in 2026, ecosystem returns to growth",
+    "url": "https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026/"
+  },
+  {
+    "date": "2027-01-01",
+    "section": "markets",
+    "headline": "Indian Rupee falls 44 paise to 93.90 as oil surges on Iran tensions",
+    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-in-the-red-falls-44-paise-to-93-90-as-oil-surges-on-iran-tensions/articleshow/137215765.cms"
+  },
+  {
+    "date": "2027-01-01",
+    "section": "markets",
+    "headline": "US stock markets brace for volatility in early 2027 amid inflation, oil price concerns",
+    "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-dow-jones-sp-500-nasdaq-2027-experts-11798779466854.html"
+  },
+  {
+    "date": "2027-01-01",
+    "section": "science",
+    "headline": "AI may have partially solved 'grand unified theory' of mathematics",
+    "url": "https://www.newscientist.com/article/2606229-grand-unified-theory-of-maths-may-have-been-partly-solved-by-ai/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+  },
+  {
+    "date": "2027-01-01",
+    "section": "science",
+    "headline": "Breakthrough in aging research: Rare DNA molecules identify 'zombie cells'",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm"
+  },
+  {
+    "date": "2027-01-01",
+    "section": "sports",
+    "headline": "South Africa defeats India in T20I series decider",
+    "url": "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS"
   }
 ]
